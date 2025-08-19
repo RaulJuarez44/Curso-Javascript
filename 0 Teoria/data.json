@@ -1,0 +1,2462 @@
+[
+  {
+    "sha": "c68d9fc0fef3ef8aa736bae2cd9da71a86952187",
+    "node_id": "C_kwDNS-7aAChjNjhkOWZjMGZlZjNlZjhhYTczNmJhZTJjZDlkYTcxYTg2OTUyMTg3",
+    "commit": {
+      "author": {
+        "name": "Hiroaki Yutani",
+        "email": "yutani.ini@gmail.com",
+        "date": "2025-06-20T11:18:39Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-06-20T11:18:39Z"
+      },
+      "message": "Remove duplicate \\cr (#6525)",
+      "tree": {
+        "sha": "02de49b09ed2d40b775dc1f602f1a4d29464eee6",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/02de49b09ed2d40b775dc1f602f1a4d29464eee6"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/c68d9fc0fef3ef8aa736bae2cd9da71a86952187",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoVUOPCRC1aQ7uu5UhlAAAvawQAAxhnAKBZ53z1WmL7tDwhCGA\nVFtyDz2DFO3C9W1G754bUThDQPCc0DNowcD1eCQ3FP3Pab8qnGPRFSwYSaq9TIaq\n/Z7s8cZkWWXoj8ETD97BHDG92S1q8sJwLRH93RUxsSi1rWxHuUr9M0TzkZyOSYjw\nFY0eeb5X3vryQcrxhlBJZ862PUYrNQjG25O+HMX3ubYFGuLEN9WaHDNs/dqOJehf\nB5LiCChXeX5NwKM48e81Cgd+tRtrxS5Z0R1EYTpeyJnFNrApKZWdPzEvqkFCHzQv\nDP31ebsF5u/NQPMF7uasJtta7agFZOjQWyMugYCFm3Vr9OdGXifQlwRacEbUe9Ez\nErn+q0uWifGV5UDE/2t9WI8oaopOfywKlcZZTvpO79b4mKjMk6vWbb94uRWRyhph\nlLov7njIqkotjlvEcHbTu1gy+cBL8Vdb91bGUyTlMbCvt1shrhdBhdPHiwgHCQYn\nIaWqSAOYcL9m0yZFRBsEEH/IP9GIbX0z7fTxP/7UWz4e8A+FhmPEGV5GiMNEMWRg\nM2vIBhhCMiOBptODexjXONXcu7TsYDakTDz5TAyF3UwED43xEn2u/s0NUrYUMAK1\nreQgxJy/wDIpNIcAcSlXsEKpAr38dCcDQPOC3XKVJk9id31iS1M0sgUnI0ZZEbIQ\nh52WhmHbAEirtRP6Skoo\n=bJ2x\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 02de49b09ed2d40b775dc1f602f1a4d29464eee6\nparent c495e9bf8c56623119a4d26fb83f144143c2716c\nauthor Hiroaki Yutani <yutani.ini@gmail.com> 1750418319 +0900\ncommitter GitHub <noreply@github.com> 1750418319 +0900\n\nRemove duplicate \\cr (#6525)\n\n",
+        "verified_at": "2025-06-20T11:18:40Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/c68d9fc0fef3ef8aa736bae2cd9da71a86952187",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/c68d9fc0fef3ef8aa736bae2cd9da71a86952187",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/c68d9fc0fef3ef8aa736bae2cd9da71a86952187/comments",
+    "author": {
+      "login": "yutannihilation",
+      "id": 1978793,
+      "node_id": "MDQ6VXNlcjE5Nzg3OTM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1978793?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yutannihilation",
+      "html_url": "https://github.com/yutannihilation",
+      "followers_url": "https://api.github.com/users/yutannihilation/followers",
+      "following_url": "https://api.github.com/users/yutannihilation/following{/other_user}",
+      "gists_url": "https://api.github.com/users/yutannihilation/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/yutannihilation/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/yutannihilation/subscriptions",
+      "organizations_url": "https://api.github.com/users/yutannihilation/orgs",
+      "repos_url": "https://api.github.com/users/yutannihilation/repos",
+      "events_url": "https://api.github.com/users/yutannihilation/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/yutannihilation/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "c495e9bf8c56623119a4d26fb83f144143c2716c",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/c495e9bf8c56623119a4d26fb83f144143c2716c",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/c495e9bf8c56623119a4d26fb83f144143c2716c"
+      }
+    ]
+  },
+  {
+    "sha": "c495e9bf8c56623119a4d26fb83f144143c2716c",
+    "node_id": "C_kwDNS-7aAChjNDk1ZTliZjhjNTY2MjMxMTlhNGQyNmZiODNmMTQ0MTQzYzI3MTZj",
+    "commit": {
+      "author": {
+        "name": "Barret Schloerke",
+        "email": "schloerke@gmail.com",
+        "date": "2025-06-19T08:00:53Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-06-19T08:00:53Z"
+      },
+      "message": "Use local to avoid function attachment (#6522)",
+      "tree": {
+        "sha": "b1c86e247bc5af16bf71960869ae92cbd38d2b9a",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/b1c86e247bc5af16bf71960869ae92cbd38d2b9a"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/c495e9bf8c56623119a4d26fb83f144143c2716c",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoU8O1CRC1aQ7uu5UhlAAAcU4QAI1SmjDGy9yIOiiOx0lUTu67\n8+JF3u08ZRJtSko5ZsdYVXo17mLPWyaoa7uJAdeM/vQkgS0rBM/IU9Q1ywQUymkd\nJM4HOaMVUuMZ0C28NJu4ABWp+MOBLpNOBMNA847tPxoGxd5rpjmOgquguTZyTCCc\nwpjuSdnpDQ/nD2zbxMa8u7eb6Uyj7D2jff3g4zM5wCHKoCto2pnmBIn5SEd8g7Gt\nwK4kk58DZxFP9/R11fTvKhOLHeMIdXLqTrjh4r2qh1sQmo98hmNaDgP8DpoRJ2e7\nF9TxqP7Aj0ARtatq7XaZCkdAk18M5qY8aawK34CcJg0ntPKz+iY42JTw9uVZmj0z\n13FjC7KqFT0N3mqEe3Wbi6bdUcXCBmQHRsSgMFsiwkZhVBuj+riusVZGPDG9KM/B\nxbeZXQvvPJUEvh66iCDJratqC2k5EjepHbnqQrwK3I/zJfOrazhIiud3gtyjD18K\nZBdPPJXx2xBo/yti06cj2ReWaMihHSxe8kMQLvHlu0k9NY+Tn8K63L/gNBMbBIK6\nEn7arQEXEGn7jb1amz3IefALnfC+Y10NMkcf1L7hq5SV5rTpwZK8SZ+E1y4nKahm\n0Ci5Sx9Ck5ghLnNz77diKNTDrditpcMyPm3CspEGC6mH82Xg6sLn8EkvsyJ3oRnR\nB5DlhmAdihaDwEwhOn/2\n=BqFJ\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree b1c86e247bc5af16bf71960869ae92cbd38d2b9a\nparent a2d0181adc10de7589bce50b13910a97e6fca756\nauthor Barret Schloerke <schloerke@gmail.com> 1750320053 -0400\ncommitter GitHub <noreply@github.com> 1750320053 +0200\n\nUse local to avoid function attachment (#6522)\n\n",
+        "verified_at": "2025-06-19T08:00:54Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/c495e9bf8c56623119a4d26fb83f144143c2716c",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/c495e9bf8c56623119a4d26fb83f144143c2716c",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/c495e9bf8c56623119a4d26fb83f144143c2716c/comments",
+    "author": {
+      "login": "schloerke",
+      "id": 93231,
+      "node_id": "MDQ6VXNlcjkzMjMx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/93231?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/schloerke",
+      "html_url": "https://github.com/schloerke",
+      "followers_url": "https://api.github.com/users/schloerke/followers",
+      "following_url": "https://api.github.com/users/schloerke/following{/other_user}",
+      "gists_url": "https://api.github.com/users/schloerke/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/schloerke/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/schloerke/subscriptions",
+      "organizations_url": "https://api.github.com/users/schloerke/orgs",
+      "repos_url": "https://api.github.com/users/schloerke/repos",
+      "events_url": "https://api.github.com/users/schloerke/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/schloerke/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a2d0181adc10de7589bce50b13910a97e6fca756",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/a2d0181adc10de7589bce50b13910a97e6fca756",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/a2d0181adc10de7589bce50b13910a97e6fca756"
+      }
+    ]
+  },
+  {
+    "sha": "a2d0181adc10de7589bce50b13910a97e6fca756",
+    "node_id": "C_kwDNS-7aAChhMmQwMTgxYWRjMTBkZTc1ODliY2U1MGIxMzkxMGE5N2U2ZmNhNzU2",
+    "commit": {
+      "author": {
+        "name": "Hiroaki Yutani",
+        "email": "yutani.ini@gmail.com",
+        "date": "2025-06-15T22:33:35Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-06-15T22:33:35Z"
+      },
+      "message": "A really minor document tweak (#6508)",
+      "tree": {
+        "sha": "ac41ed506e5e8a366d9a383e4b74f4435e308bfa",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/ac41ed506e5e8a366d9a383e4b74f4435e308bfa"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/a2d0181adc10de7589bce50b13910a97e6fca756",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoT0o/CRC1aQ7uu5UhlAAAh68QAIJJ5L06kCjekPqPmYbEyEGC\n4UcUxNy7pb6RacSjlaJZjlhRr3SHx67wwZcT4m4g8kTpygMyYv/UaBBMp0w4a1N/\nouczWcbu+AE6MI1lRBb01epQ4iPVHmRWhasZGEutwQmpYm14iA+opxhNfIR08h8D\n8OdegwEMvmnsLjbafOmcJXiQTUgayw1OqZ25Ku/bgDtrdrxgfkkViwwyCkLmgPEO\nOz/dNNyGIvk46wvgpZnizgy/KGH6oqgyOQCl2+ztIHThrlC+TTnRRVUPPdqaYooJ\n4Q4ns9YaIsssitO2zVguHCKEzi3JXgS3dd7UZzOFCvpefSlDxc1IBP9EI+NH6sRD\n2z+zzig/dC8gVGqpssHEwCm0izEPo/BGdHD0nXgj7uXkRgcdIF3yWo4DjspfIITL\ngmf/TS2qMwQat85ht0UpQ4PBL/SBAzZwB4UCXA3CnbOYbjI0MChBqQN5CXKaMzEo\nOxxCrrJXvM8zAPxoJz43DQoXvJgyC0eUspoc9cr+Y3mvhOHJVC7bO1f/ZZ1nGXNS\n7+7FJFF0cq2w6ZzwJ0e/8GKoYZTpoSOgwvSsJRoZlaNwJzaHSKvy3oHE6igSpjoX\nA2gnvkyAvf7mqBxGkmMTPKS5N44eHrSHpPchHXZJZ4nOg8oVVuI4qPKSb009Lzje\n5eRuyNXkiB3aTOZV8nxW\n=u8SJ\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree ac41ed506e5e8a366d9a383e4b74f4435e308bfa\nparent 9f80c8c7b7bce220604737846956cfa1dbfeb0dc\nauthor Hiroaki Yutani <yutani.ini@gmail.com> 1750026815 +0900\ncommitter GitHub <noreply@github.com> 1750026815 +0900\n\nA really minor document tweak (#6508)\n\n",
+        "verified_at": "2025-06-15T22:33:38Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/a2d0181adc10de7589bce50b13910a97e6fca756",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/a2d0181adc10de7589bce50b13910a97e6fca756",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/a2d0181adc10de7589bce50b13910a97e6fca756/comments",
+    "author": {
+      "login": "yutannihilation",
+      "id": 1978793,
+      "node_id": "MDQ6VXNlcjE5Nzg3OTM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1978793?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yutannihilation",
+      "html_url": "https://github.com/yutannihilation",
+      "followers_url": "https://api.github.com/users/yutannihilation/followers",
+      "following_url": "https://api.github.com/users/yutannihilation/following{/other_user}",
+      "gists_url": "https://api.github.com/users/yutannihilation/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/yutannihilation/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/yutannihilation/subscriptions",
+      "organizations_url": "https://api.github.com/users/yutannihilation/orgs",
+      "repos_url": "https://api.github.com/users/yutannihilation/repos",
+      "events_url": "https://api.github.com/users/yutannihilation/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/yutannihilation/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "9f80c8c7b7bce220604737846956cfa1dbfeb0dc",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/9f80c8c7b7bce220604737846956cfa1dbfeb0dc",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/9f80c8c7b7bce220604737846956cfa1dbfeb0dc"
+      }
+    ]
+  },
+  {
+    "sha": "9f80c8c7b7bce220604737846956cfa1dbfeb0dc",
+    "node_id": "C_kwDNS-7aACg5ZjgwYzhjN2I3YmNlMjIwNjA0NzM3ODQ2OTU2Y2ZhMWRiZmViMGRj",
+    "commit": {
+      "author": {
+        "name": "Thomas Lin Pedersen",
+        "email": "thomasp85@gmail.com",
+        "date": "2025-06-11T11:51:19Z"
+      },
+      "committer": {
+        "name": "Thomas Lin Pedersen",
+        "email": "thomasp85@gmail.com",
+        "date": "2025-06-11T11:51:19Z"
+      },
+      "message": "run revdepcheck",
+      "tree": {
+        "sha": "d4ff49beb21c9ecde6ec2009adff1933cabfcb36",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/d4ff49beb21c9ecde6ec2009adff1933cabfcb36"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/9f80c8c7b7bce220604737846956cfa1dbfeb0dc",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\niQIzBAABCAAdFiEELEH8v3WxpmNpS0Rk6F08J8DZKtMFAmhJbbcACgkQ6F08J8DZ\nKtMkZhAA0FSzw6VxvkIYcLO9iFLFOd/ldGJibvEyytE13ON4b8+7qP0J4l7g+ydQ\np7iaaq6e9W0/xQj1V30l9hpW21uk5dMLfrt9QRuKCgWVttmgvRrUYS/sCw7JLZUv\nQKbFDEtgRaQL+2vlFaGMVhAtmRnXJz5gDjtlOYi3ylyYKS2haYeCU9EbnOVUDcXr\nM5Mfth7FEALF9+VMba1/cOpdcBlhiSIQvfHM8A1t8i2zqD9TB0T5NS5JE0JjO/ek\nJTMUvjb+W79a0oE207T5IAcDEynXJGP0DDAdqDjKJD1aOpAmv0nnPwVRyqlv5M2w\nP7pMEA8/AnPKX93bnnPD4+e5IBnpi5HvrxkV7LCeR7OKdjW9aVP/5qlfPQr+mjQw\nETUmN5kEaJp0tW74T9Sn9GS5T0RtgAe6LgplhhL/H7+lcjCNRsrmct3xX43I3vQn\naFPeBw7RE0ScGoiUf1sKwLVx3bSdeslG7QMZFegkSKcnFmoIzuidswjlzKMDGa+e\n4gyi2CGs/K/c1tKhdmHn62Z0kTCwE9F8RLc9AhfaHrgoB7xETPqp7LuMZusPE7uH\noWre/VfBEx4LpoO34Hc9cawmTNzRpOUbIhplyoqN0/N4BKVG+5gLEarlHLJmk/kf\nFOdpSgfr/bb/h9oq94CrdidFcoOfeYjqmm58uRymTI+PhztFC/k=\n=Jl1G\n-----END PGP SIGNATURE-----",
+        "payload": "tree d4ff49beb21c9ecde6ec2009adff1933cabfcb36\nparent 674193803c6233afcde41f867432bcf91c24607f\nauthor Thomas Lin Pedersen <thomasp85@gmail.com> 1749642679 +0200\ncommitter Thomas Lin Pedersen <thomasp85@gmail.com> 1749642679 +0200\n\nrun revdepcheck\n",
+        "verified_at": "2025-06-11T11:52:42Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/9f80c8c7b7bce220604737846956cfa1dbfeb0dc",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/9f80c8c7b7bce220604737846956cfa1dbfeb0dc",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/9f80c8c7b7bce220604737846956cfa1dbfeb0dc/comments",
+    "author": {
+      "login": "thomasp85",
+      "id": 1775316,
+      "node_id": "MDQ6VXNlcjE3NzUzMTY=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1775316?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/thomasp85",
+      "html_url": "https://github.com/thomasp85",
+      "followers_url": "https://api.github.com/users/thomasp85/followers",
+      "following_url": "https://api.github.com/users/thomasp85/following{/other_user}",
+      "gists_url": "https://api.github.com/users/thomasp85/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/thomasp85/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/thomasp85/subscriptions",
+      "organizations_url": "https://api.github.com/users/thomasp85/orgs",
+      "repos_url": "https://api.github.com/users/thomasp85/repos",
+      "events_url": "https://api.github.com/users/thomasp85/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/thomasp85/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "thomasp85",
+      "id": 1775316,
+      "node_id": "MDQ6VXNlcjE3NzUzMTY=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1775316?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/thomasp85",
+      "html_url": "https://github.com/thomasp85",
+      "followers_url": "https://api.github.com/users/thomasp85/followers",
+      "following_url": "https://api.github.com/users/thomasp85/following{/other_user}",
+      "gists_url": "https://api.github.com/users/thomasp85/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/thomasp85/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/thomasp85/subscriptions",
+      "organizations_url": "https://api.github.com/users/thomasp85/orgs",
+      "repos_url": "https://api.github.com/users/thomasp85/repos",
+      "events_url": "https://api.github.com/users/thomasp85/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/thomasp85/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "674193803c6233afcde41f867432bcf91c24607f",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/674193803c6233afcde41f867432bcf91c24607f",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/674193803c6233afcde41f867432bcf91c24607f"
+      }
+    ]
+  },
+  {
+    "sha": "674193803c6233afcde41f867432bcf91c24607f",
+    "node_id": "C_kwDNS-7aACg2NzQxOTM4MDNjNjIzM2FmY2RlNDFmODY3NDMyYmNmOTFjMjQ2MDdm",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-06-11T08:24:55Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-06-11T08:24:55Z"
+      },
+      "message": "Tiptoe around `na.value` (#6500)\n\n* separate logic for complex structures\n\n* use `is_null`",
+      "tree": {
+        "sha": "a1c9e157213048d6d05dbd2cd79d22b0556021cf",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/a1c9e157213048d6d05dbd2cd79d22b0556021cf"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/674193803c6233afcde41f867432bcf91c24607f",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoST1XCRC1aQ7uu5UhlAAAP8AQACRgj5hTqmmVuDYKsdPIajV7\no1hKJG0kn69ZTbSc7tpdqP/6oKdiF8A5xEHHLtsYxNY9rcXcJWVUvcEv0dPQgrhE\n4fzK4Xk17XW0x4HnH1hpY0qdO70S2tTSme7qAeA48kt4wl9xkrtUJMfCnbwuj32K\nEl2yPTTFIzgPHPVa+46iPSmA89cc1toC3MIptwe5AU/Gq+1efxnWzbuX+o/mAWSA\niu0yjXvwM9bhMUIk1x+SN4G6S3TYJkloOu5U5xv6Q0GXPm6nL50ueT8iO2IZ3ug0\nw2FUfu3zS9PnxzG3yn/MXgYlpJ5d9D61g181px+BMU/cbyeIg4zw8tmZftNboL2g\nH6GJuTwsMq4ova4vWQu0+RI3frMV3Zory1plAAXN1GdIWKdmcnl58N8hxQ48+DSN\ns3ZxbYJB3QdTqP/tCNhzR0lLucjX3QBlBBhDPysbUQ2xjNachseHRK6QtCH/MOza\nLKpWaSTP4rm01tfm5vT6N9cybIgjZWTfS5PEH1byvj/hvHtw7ufsXSyYAa6YX7Az\nL52IvG10nedt8x3gfT5mvPc0vKP+YubfMBq8aRnGzXqrG4aRnC4SvFGFcYajG9ji\n1w/mLu1D9fi5I8DchisdM0QSAdV77qep6hx/19vte6/C8jl5RJMYwq9O2yEo5TAu\ngx7auXqSi+bFFHHoMb3l\n=O7Gs\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a1c9e157213048d6d05dbd2cd79d22b0556021cf\nparent d57ce4cff9f3d2b77cbc88d51a6e2a1872f20812\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1749630295 +0200\ncommitter GitHub <noreply@github.com> 1749630295 +0200\n\nTiptoe around `na.value` (#6500)\n\n* separate logic for complex structures\n\n* use `is_null`",
+        "verified_at": "2025-06-11T08:29:57Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/674193803c6233afcde41f867432bcf91c24607f",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/674193803c6233afcde41f867432bcf91c24607f",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/674193803c6233afcde41f867432bcf91c24607f/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d57ce4cff9f3d2b77cbc88d51a6e2a1872f20812",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/d57ce4cff9f3d2b77cbc88d51a6e2a1872f20812",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/d57ce4cff9f3d2b77cbc88d51a6e2a1872f20812"
+      }
+    ]
+  },
+  {
+    "sha": "d57ce4cff9f3d2b77cbc88d51a6e2a1872f20812",
+    "node_id": "C_kwDNS-7aAChkNTdjZTRjZmY5ZjNkMmI3N2NiYzg4ZDUxYTZlMmExODcyZjIwODEy",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-06-11T06:59:45Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-06-11T06:59:45Z"
+      },
+      "message": "Reimplement classes in S7 (#6364)\n\n* add S7 as import\n\n* custom properties for theme elements\n\n* convert theme elements to S7 classes\n\n* adapt element definitions\n\n* convert element_grob to S7 generic\n\n* replace merge_element by S7\n\n* implement `$.element` for backward compatibility\n\n* Use S7 properties\n\n* fix `inherits()` issues\n\n* fix misc issues\n\n* Revert \"implement `$.element` for backward compatibility\"\n\nThis reverts commit b038e8f633d8526f6e20ee9bf4549634cc38d565.\n\n* don't rely on `element$prop`\n\n* move element properties\n\n* convert `margin` to S7\n\n* I liked index properties as an idea but apparently they print badly\n\n* adapt failing example\n\n* import S7\n\n* convert theme to S7\n\n* Reimplement S3 <uneval> into S7 <mapping>\n\n* convert labels to S7\n\n* make S7 class_ggplot\n\n* Use `@` as accessor\n\n* double dispatch for `ggplot_add()`\n\n* Write methods for external generics as S7\n\n* backward compatibility for ggplot class\n\n* Implement <ggplot_built> as S7\n\n* implement `as.gtable` methods\n\n* rename mapping to class_mapping\n\n* refine class_ggplot_built and related functions\n\n* also access ggplot_built slots with normal extractors\n\n* resolve gnarlyness in S3/S7 method conflicts\n\n* fix esoteric 'promise already under evaluation' error\n\n* fix series of minor issues\n\n* export theme as class\n\n* export labels class\n\n* collect classes in one place\n\n* revert @include decisions\n\n* Make S7 generic of `get_alt_text()`\n\n* backport `@`\n\n* exempt classes from pkgdown\n\n* lol at my incompetence\n\n* allow variant error messages\n\n* workaround for old R versions\n\n* update pkgdown index\n\n* backport `@`\n\n* S7-aware `is_theme_element()`\n\n* utility for grabbing props\n\n* use classic extractors and subassignment\n\n* fallback for `register_theme_elements()`\n\n* contingencies for `inherits(x, <S7>)` on old R versions\n\n* use `is_theme()`\n\n* sprinkle notes\n\n* bump staged deprecations\n\n* add linejoins\n\n* Disable `ggtext::element_markdown()` example\n\n* fix failing tests\n\n* redocument\n\n* fix doc links\n\n* soft-deprecate `%+%`\n\n* simplify logic block\n\n* don't evaluate code temporarily in FAQ example\n\n* run revdepcheck\n\n* recover from S3 mappings\n\n* enable classic subsetting for ggplot_built\n\n* fix typo\n\n* prevent NSE shenannigans\n\n* avoid `%+%` in test code\n\n* add 'meta' property to track arbitrary fields\n\n* document new property\n\n* fix stretchy guide bug\n\n* backward compatibility for `ggplot_add()`\n\n* backward compatibility for `ggplot_add()`\n\n* notes for the future\n\n* backward compatibility for `ggplot_gtable()`\n\n* backwards compatibility for `element_grob()`\n\n* keep theme class\n\n* add news bullet\n\n* redirect other news\n\n* add `italic`/`fontweight`/`fontwidth` properties (#6458)\n\n* contingencies for old elements\n\n* left out null/blank handling to from methods to generic\n\n* also merge s3 elements\n\n* revdepcheck\n\n* remove outdated duplicate\n\n* append old element classes\n\n* append old uneval class\n\n* append old ggplot classes\n\n* allow for numeric `face`\n\n* Symmetry between `$` and `[[` methods\n\n* Revert `ggplot()` constructor to S3\n\n* fallback for unit margins\n\n* repair invalid theme\n\n* make `rotate_just()` resilient for mixed S3/S7 classes\n\n* redocument/snapshot\n\n* revdepcheck\n\n* contend with vector input\n\n* unify mapping validation\n\n* more carefullyl extract margins\n\n* try to prevent cyclical `+`\n\n* include snapshots\n\n* protection against vectorised input\n\n* fix  typo\n\n* add `as.list()` method\n\n* be fussy about margin input length\n\n* tiny version bump\n\n* allow numeric colour\n\n* defend against insanity\n\n---------\n\nCo-authored-by: Thomas Lin Pedersen <thomasp85@gmail.com>",
+      "tree": {
+        "sha": "51c0ca8c9b592eeafa3b7be616f8b56f9ec253ab",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/51c0ca8c9b592eeafa3b7be616f8b56f9ec253ab"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/d57ce4cff9f3d2b77cbc88d51a6e2a1872f20812",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoSSlhCRC1aQ7uu5UhlAAAB10QACgsdWEIj1Z1ReZZjJtjJWtq\nLbrU3tjuqbFmUp1imZh/O06W5bLBnHWBL7qBbIJmdX+NZxScJeaJIt0cFKGHBvr5\nkKI5rXRVGjsvo71z+sRH28rL3oML+38sNn/3sgfWIx61clgmW0xBRMwKAZQkyBH4\nTfOFdmPHLkdDnAdrVkPjcQa4ezqoY9BZPN1WFBiQp3Yeya3dwG695ymhI3M5sVDL\n6SAsMByKE69cmIuo2NLXvV5Xxg2KKRWWiOm65DgYkmOw+NTPwa+906Ssny3jy1gi\nIXxGImFiXkYJxyFsEmRdGHUheGTrED0BBIonmSOpGVU6zWTE/7f/88sPpbePFHeu\nBgnskmQyTw52AxOknXiQ9MaRoz3RBpauDjbyJCmVJVqhwbGdZflXHMgZq7Hfc5lZ\nuIHYaw2LMFXO3By9EhaPnl0330aF6mbi8xqHg6VF/ovv5hCtrM28kEUD0aabSmga\ne/MwVzRbgjRglNntWljwm+ZrH0tfjMc/CGDRTmZd3eG6Otex4etkjE6yGgxPISD5\nISm923lMEdM4ub9v2qPnTrT70MJoOFov2rVbNFL3cELu7N2HFBQFksG+Yly6Ls7E\nVZ+9Jng9vg/KBAwyYvDRnKVlM6KdqB3MMnVsMYxKXGuKZzAysSkTPOQ83RW1M8Cb\nH6E61GGquAK620cWX0LR\n=6K4E\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 51c0ca8c9b592eeafa3b7be616f8b56f9ec253ab\nparent f7da3b48f889fed186f66bea0378f9a331265181\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1749625185 +0200\ncommitter GitHub <noreply@github.com> 1749625185 +0200\n\nReimplement classes in S7 (#6364)\n\n* add S7 as import\n\n* custom properties for theme elements\n\n* convert theme elements to S7 classes\n\n* adapt element definitions\n\n* convert element_grob to S7 generic\n\n* replace merge_element by S7\n\n* implement `$.element` for backward compatibility\n\n* Use S7 properties\n\n* fix `inherits()` issues\n\n* fix misc issues\n\n* Revert \"implement `$.element` for backward compatibility\"\n\nThis reverts commit b038e8f633d8526f6e20ee9bf4549634cc38d565.\n\n* don't rely on `element$prop`\n\n* move element properties\n\n* convert `margin` to S7\n\n* I liked index properties as an idea but apparently they print badly\n\n* adapt failing example\n\n* import S7\n\n* convert theme to S7\n\n* Reimplement S3 <uneval> into S7 <mapping>\n\n* convert labels to S7\n\n* make S7 class_ggplot\n\n* Use `@` as accessor\n\n* double dispatch for `ggplot_add()`\n\n* Write methods for external generics as S7\n\n* backward compatibility for ggplot class\n\n* Implement <ggplot_built> as S7\n\n* implement `as.gtable` methods\n\n* rename mapping to class_mapping\n\n* refine class_ggplot_built and related functions\n\n* also access ggplot_built slots with normal extractors\n\n* resolve gnarlyness in S3/S7 method conflicts\n\n* fix esoteric 'promise already under evaluation' error\n\n* fix series of minor issues\n\n* export theme as class\n\n* export labels class\n\n* collect classes in one place\n\n* revert @include decisions\n\n* Make S7 generic of `get_alt_text()`\n\n* backport `@`\n\n* exempt classes from pkgdown\n\n* lol at my incompetence\n\n* allow variant error messages\n\n* workaround for old R versions\n\n* update pkgdown index\n\n* backport `@`\n\n* S7-aware `is_theme_element()`\n\n* utility for grabbing props\n\n* use classic extractors and subassignment\n\n* fallback for `register_theme_elements()`\n\n* contingencies for `inherits(x, <S7>)` on old R versions\n\n* use `is_theme()`\n\n* sprinkle notes\n\n* bump staged deprecations\n\n* add linejoins\n\n* Disable `ggtext::element_markdown()` example\n\n* fix failing tests\n\n* redocument\n\n* fix doc links\n\n* soft-deprecate `%+%`\n\n* simplify logic block\n\n* don't evaluate code temporarily in FAQ example\n\n* run revdepcheck\n\n* recover from S3 mappings\n\n* enable classic subsetting for ggplot_built\n\n* fix typo\n\n* prevent NSE shenannigans\n\n* avoid `%+%` in test code\n\n* add 'meta' property to track arbitrary fields\n\n* document new property\n\n* fix stretchy guide bug\n\n* backward compatibility for `ggplot_add()`\n\n* backward compatibility for `ggplot_add()`\n\n* notes for the future\n\n* backward compatibility for `ggplot_gtable()`\n\n* backwards compatibility for `element_grob()`\n\n* keep theme class\n\n* add news bullet\n\n* redirect other news\n\n* add `italic`/`fontweight`/`fontwidth` properties (#6458)\n\n* contingencies for old elements\n\n* left out null/blank handling to from methods to generic\n\n* also merge s3 elements\n\n* revdepcheck\n\n* remove outdated duplicate\n\n* append old element classes\n\n* append old uneval class\n\n* append old ggplot classes\n\n* allow for numeric `face`\n\n* Symmetry between `$` and `[[` methods\n\n* Revert `ggplot()` constructor to S3\n\n* fallback for unit margins\n\n* repair invalid theme\n\n* make `rotate_just()` resilient for mixed S3/S7 classes\n\n* redocument/snapshot\n\n* revdepcheck\n\n* contend with vector input\n\n* unify mapping validation\n\n* more carefullyl extract margins\n\n* try to prevent cyclical `+`\n\n* include snapshots\n\n* protection against vectorised input\n\n* fix  typo\n\n* add `as.list()` method\n\n* be fussy about margin input length\n\n* tiny version bump\n\n* allow numeric colour\n\n* defend against insanity\n\n---------\n\nCo-authored-by: Thomas Lin Pedersen <thomasp85@gmail.com>",
+        "verified_at": "2025-06-11T06:59:50Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/d57ce4cff9f3d2b77cbc88d51a6e2a1872f20812",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/d57ce4cff9f3d2b77cbc88d51a6e2a1872f20812",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/d57ce4cff9f3d2b77cbc88d51a6e2a1872f20812/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f7da3b48f889fed186f66bea0378f9a331265181",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/f7da3b48f889fed186f66bea0378f9a331265181",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/f7da3b48f889fed186f66bea0378f9a331265181"
+      }
+    ]
+  },
+  {
+    "sha": "f7da3b48f889fed186f66bea0378f9a331265181",
+    "node_id": "C_kwDNS-7aAChmN2RhM2I0OGY4ODlmZWQxODZmNjZiZWEwMzc4ZjlhMzMxMjY1MTgx",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-06-03T10:37:08Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-06-03T10:37:08Z"
+      },
+      "message": "Fix label formatting bug in warning (#6483)\n\n* handle warnings about function-labels\n\n* include in test\n\n* approve snapshot of updated test",
+      "tree": {
+        "sha": "03451932abc8ac8d78f02c4c92fb6fba26571ccc",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/03451932abc8ac8d78f02c4c92fb6fba26571ccc"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/f7da3b48f889fed186f66bea0378f9a331265181",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoPtBUCRC1aQ7uu5UhlAAAW0EQAFMDZ6I1KjvrDtiUCy5+Kpp9\nxcd2HnfNSbKEBVYBYDNmAK/TdLu83IjBf2L+NtRn3YSOKgdh1hulAjUUqvnMgwrL\neVxTcsX5pWdI8W95It+o4xkrdG1WSsK1kHB+IpTM6j2OzmEV6dZWd1QSg56fPa/x\nc/oo9KzPs5fP4x5gw7CVJL+K3gdfY9UdOHLYe8Klrh/JNbu5etYx9uo1zCpushUn\nlDVTHAkiEO/ddB9X0jnFBOpOd4JmFt53YE9KYKIYruZW7qsDl8zKi9Wa/jwpzTOX\nUO4Xi3K5dOJQCfqHkpz3hRuDpXv7A12xaEqDTes2ZbXLtQIkOicTPWesdHNMzIk2\n06RsSM1ka4rUaJFsDylcR2z8O8h8lWbYR3f/FAsnKqUnBHJY0k/Zq6YSxVfoUQwr\npA8vCxiupUtLN9OaLACUTYmgyJccXowjJOdAKRuR+y+tKastIvpr56d3VXyjnoVb\nyPYYLeSb1Jo3R8CfOh5R9Bx9YA2qfHhxlEiv1avoUJXb7n/tOz5z2Ez2jUdtzOVU\nbmP7pei/iu1Y3V4+kB5L0TwEB4te5HYMUkgi1elUn0vxbSOJLMCyXB+dUiag4GYN\nYSjon5QC8ohTkx0iSbHbJh/AFSBz0uUbRBx7nOFUwIBh7LzaJ4hMHGIBEh3MizcP\nT+C05FqTgQyqwO98YjRR\n=SdVG\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 03451932abc8ac8d78f02c4c92fb6fba26571ccc\nparent 16c5029be0a4384a9c257702d97732f2833dadf1\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1748947028 +0200\ncommitter GitHub <noreply@github.com> 1748947028 +0200\n\nFix label formatting bug in warning (#6483)\n\n* handle warnings about function-labels\n\n* include in test\n\n* approve snapshot of updated test",
+        "verified_at": "2025-06-03T10:37:20Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/f7da3b48f889fed186f66bea0378f9a331265181",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/f7da3b48f889fed186f66bea0378f9a331265181",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/f7da3b48f889fed186f66bea0378f9a331265181/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "16c5029be0a4384a9c257702d97732f2833dadf1",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/16c5029be0a4384a9c257702d97732f2833dadf1",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/16c5029be0a4384a9c257702d97732f2833dadf1"
+      }
+    ]
+  },
+  {
+    "sha": "16c5029be0a4384a9c257702d97732f2833dadf1",
+    "node_id": "C_kwDNS-7aACgxNmM1MDI5YmUwYTQzODRhOWMyNTc3MDJkOTc3MzJmMjgzM2RhZGYx",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-06-03T10:36:45Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-06-03T10:36:45Z"
+      },
+      "message": "Fix legend key sizes (#6485)\n\n* fix stretchy guide bug\n\n* don't override legend key size",
+      "tree": {
+        "sha": "625a79a3aa8ba13faafdc6ccc8584dd9a4113c2f",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/625a79a3aa8ba13faafdc6ccc8584dd9a4113c2f"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/16c5029be0a4384a9c257702d97732f2833dadf1",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoPtA9CRC1aQ7uu5UhlAAA0BAQAKW50Nr3JquzNkLSRfQOuQVS\nD3dJukTiHRJIKJka2+xzYF1k0u/du+e3tAN72PxzU1TyyOsG7WUAoKMuqur/1bLZ\nBv2wNuzcIMILHlTW9nshD9xLRDIS6QGK71aYD7zIwm4+y9LdR64PfSGINKCMPxlU\nT5/vHayNUzC73Gf7ISimIPEYm16rKfiSzlSfzhS3CPueRISkEohJm8p/9D2dQmV5\nzsLWURogpXyIPAA3sb1UTw2+pj+KiVQemB6cHLKS2GPzv3fXUpkuipMdDrddR5BT\n+MqMjM35PrNIR+KIDXXeKyLOs93SCmen7gz1eKVdXu5ImEtl3w+9PwSLajDjXzRm\nwMYNugrI9akPecKffq9RYj3VPXeiYpJx/JesbrUmtXKT2vozjJ5E8fzo4jQv40Xl\nYRxiIQeJbcWzXjP22XMSA3lg0scZnilrcXrL54WXPFGefyNmBvlat8RsE4Z/W5/L\nZ9pUIdAEKcE9kO5g7qIqGKoE82XCr2HuGYp/MCK27qLpV8+/jDrH3WIwvc7p99+l\nX/esmDORXJcL+0bhODwyeRyS3nUfnoNPkri0ALshhSfrQ/kKKrCN/1ZCaoeTL7hc\nqk+RQMTQbxC+tfF35xCVXMS9kUJj5fQGdILTwUYO/P3Qq3CDSvgeOqmShn5FVI1m\nLw1cwvAnskJI8lCAhIYY\n=vXug\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 625a79a3aa8ba13faafdc6ccc8584dd9a4113c2f\nparent 3085fc1a8057d5cd3c1c1552f23536bbff778b17\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1748947005 +0200\ncommitter GitHub <noreply@github.com> 1748947005 +0200\n\nFix legend key sizes (#6485)\n\n* fix stretchy guide bug\n\n* don't override legend key size",
+        "verified_at": "2025-06-03T10:36:48Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/16c5029be0a4384a9c257702d97732f2833dadf1",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/16c5029be0a4384a9c257702d97732f2833dadf1",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/16c5029be0a4384a9c257702d97732f2833dadf1/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "3085fc1a8057d5cd3c1c1552f23536bbff778b17",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/3085fc1a8057d5cd3c1c1552f23536bbff778b17",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/3085fc1a8057d5cd3c1c1552f23536bbff778b17"
+      }
+    ]
+  },
+  {
+    "sha": "3085fc1a8057d5cd3c1c1552f23536bbff778b17",
+    "node_id": "C_kwDNS-7aACgzMDg1ZmMxYTgwNTdkNWNkM2MxYzE1NTJmMjM1MzZiYmZmNzc4YjE3",
+    "commit": {
+      "author": {
+        "name": "Hadley Wickham",
+        "email": "h.wickham@gmail.com",
+        "date": "2025-05-30T20:21:58Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-30T20:21:58Z"
+      },
+      "message": "Add kapa.ai integration to website (#6490)",
+      "tree": {
+        "sha": "9477871a8426eee7fa827aa4ff079cf2526bb1bc",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/9477871a8426eee7fa827aa4ff079cf2526bb1bc"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/3085fc1a8057d5cd3c1c1552f23536bbff778b17",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoOhNmCRC1aQ7uu5UhlAAAdV0QAEG1QGNxI2/fdVWNBUx3Pho4\nfA9n469753dC5Y1tl7zSrSZc9DPbR9+PTk4RKGnuihTv/Zunutu3kA74W6J9/fFi\nEBTY3UKgjI0YhHozt9gJcx5kkdV/wEM+goOE2hV/Zr/3Diu8L/t9qomi3hkKBICI\np+O2N+jTBGxmpf9CRuKfaBdiVwUEBnIQ50CtGMJqMXGlLBYIUzLRFhJDoAjbUCoB\nk3uE2AKuRXRs7jjf08ykHZbtD3RyQkPYqqqjTvOLxI+b8yz+63NP0IrRwac1KhKA\nznUVNAOi+YttA4pzlUcGVS3WHSRK8Cqo3u8756fy8eviLjYyYohg5tXiMeBXg/a+\n0y3m6oFA18328XVt6tVTu0i+sdUATgLlrGLtRaSyo47U8cbiAgG2kD6QPJ7d4rFU\ngam5bkRR3AoT3hWxYlxw4hpLRovOD3ADxh4RM8hKk/vtElscD4q8xEWAwPSu+Qpd\nKluOoDzdBxZfYNEu0u8G/hepKvBNYo20BhuESnMym5D2VbzvJKD6MIdUp4fcE7fO\ngZinj6Ks5IY/lerQX07Hnk3ts1kAFZ/IMN4fNTf8FGDC4KuyACL09asyH9zxRjHb\n284eg84bB7VJ6TfFg7C7SfjBmKTUkv8mUxs+saUlWLoZS9NpbbB9rfcaUiJqNc+R\n6kniqu0xhShId9mMkg3C\n=mPOO\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 9477871a8426eee7fa827aa4ff079cf2526bb1bc\nparent 7798431a0a92bd7cafa3c48455f7f5a0aa40e12d\nauthor Hadley Wickham <h.wickham@gmail.com> 1748636518 -0500\ncommitter GitHub <noreply@github.com> 1748636518 -0500\n\nAdd kapa.ai integration to website (#6490)\n\n",
+        "verified_at": "2025-05-30T20:22:06Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/3085fc1a8057d5cd3c1c1552f23536bbff778b17",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/3085fc1a8057d5cd3c1c1552f23536bbff778b17",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/3085fc1a8057d5cd3c1c1552f23536bbff778b17/comments",
+    "author": {
+      "login": "hadley",
+      "id": 4196,
+      "node_id": "MDQ6VXNlcjQxOTY=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4196?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/hadley",
+      "html_url": "https://github.com/hadley",
+      "followers_url": "https://api.github.com/users/hadley/followers",
+      "following_url": "https://api.github.com/users/hadley/following{/other_user}",
+      "gists_url": "https://api.github.com/users/hadley/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/hadley/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/hadley/subscriptions",
+      "organizations_url": "https://api.github.com/users/hadley/orgs",
+      "repos_url": "https://api.github.com/users/hadley/repos",
+      "events_url": "https://api.github.com/users/hadley/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/hadley/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7798431a0a92bd7cafa3c48455f7f5a0aa40e12d",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/7798431a0a92bd7cafa3c48455f7f5a0aa40e12d",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/7798431a0a92bd7cafa3c48455f7f5a0aa40e12d"
+      }
+    ]
+  },
+  {
+    "sha": "7798431a0a92bd7cafa3c48455f7f5a0aa40e12d",
+    "node_id": "C_kwDNS-7aACg3Nzk4NDMxYTBhOTJiZDdjYWZhM2M0ODQ1NWY3ZjVhMGFhNDBlMTJk",
+    "commit": {
+      "author": {
+        "name": "June Choe",
+        "email": "52832839+yjunechoe@users.noreply.github.com",
+        "date": "2025-05-27T09:54:24Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-27T09:54:24Z"
+      },
+      "message": "Ensure ggproto methods start with `{` (#6460)\n\n* add curly braces\n\n* add test\n\n* spell out identity()\n\n* bracket `Scale$palette()`\n\n* report potential test failures\n\n* add positive/negative control to test\n\n* fix test\n\n---------\n\nCo-authored-by: Teun van den Brand <tahvdbrand@gmail.com>",
+      "tree": {
+        "sha": "98b5b4ab26aa56916638862ee3b4502e0c881247",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/98b5b4ab26aa56916638862ee3b4502e0c881247"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/7798431a0a92bd7cafa3c48455f7f5a0aa40e12d",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoNYvRCRC1aQ7uu5UhlAAAH88QAAY8Ls/InapiPTAV71jVtnno\n28q45gxiOCu7Dtf+vRs79Uwdsr0oF+sGhwfK0ph6KClfoiGfIETx56plwqh9M65L\nFp7jCVfIrGaukoKrehXziyrgLxpry38uX3dZM7s9teoujtgZ9+jeNVwpxj7m5bqr\nRRewLceh5S7fuRHyNunvdvyq19FO0F+Kaj69WvGfwjAcFKcR1hYM+LFz1ZoPDsDe\n/JZRFjYv39vq6QCKlY6HhbwnzhlpNIuNrugJWzDk/ugRoen2GWrv09miulQcQyXt\nGOyPB6KAASyXMhaTKlBaCSuqUdRnyCRoNFih5OI1zqT+hFtEhMSPZF/6C7s+mP29\nrQyXwFqYb60cEbWtR3jgLfMOgNSEXRabwrS2hrnNT7cHmd5Bku//EcZX+CeIiphn\nWPqh4/VnWJT5Ucz5HyhtLlnz60WE2Zgnrm56Cva9o9c9SZqQXGolH5/N5HwnvUuM\ni48xNvjN6MiadDkp4g3fiIXrqJUXFE+OJ575fbxWHD8hlSFDZDIxl6j85x0SDzPR\nsscfVUVs6bIazUymCW6nT5e1mo1GvuLC3lNMOi4lsLHCHNmvAI3GlFvjCC7eUQ/R\nZ8ML9fBffOCgHungDZmWgDNCDlbbbSsKSanv1tq4ykgAOrrihZl8XBrW8PZI+YEw\nLBXXB7lCrDrS+mW46nhS\n=OxCq\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 98b5b4ab26aa56916638862ee3b4502e0c881247\nparent 5ad87369163a01ef0df78b9dc215cd0d77262194\nauthor June Choe <52832839+yjunechoe@users.noreply.github.com> 1748339664 -0400\ncommitter GitHub <noreply@github.com> 1748339664 +0200\n\nEnsure ggproto methods start with `{` (#6460)\n\n* add curly braces\n\n* add test\n\n* spell out identity()\n\n* bracket `Scale$palette()`\n\n* report potential test failures\n\n* add positive/negative control to test\n\n* fix test\n\n---------\n\nCo-authored-by: Teun van den Brand <tahvdbrand@gmail.com>",
+        "verified_at": "2025-05-27T09:54:29Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/7798431a0a92bd7cafa3c48455f7f5a0aa40e12d",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/7798431a0a92bd7cafa3c48455f7f5a0aa40e12d",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/7798431a0a92bd7cafa3c48455f7f5a0aa40e12d/comments",
+    "author": {
+      "login": "yjunechoe",
+      "id": 52832839,
+      "node_id": "MDQ6VXNlcjUyODMyODM5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/52832839?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yjunechoe",
+      "html_url": "https://github.com/yjunechoe",
+      "followers_url": "https://api.github.com/users/yjunechoe/followers",
+      "following_url": "https://api.github.com/users/yjunechoe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/yjunechoe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/yjunechoe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/yjunechoe/subscriptions",
+      "organizations_url": "https://api.github.com/users/yjunechoe/orgs",
+      "repos_url": "https://api.github.com/users/yjunechoe/repos",
+      "events_url": "https://api.github.com/users/yjunechoe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/yjunechoe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "5ad87369163a01ef0df78b9dc215cd0d77262194",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/5ad87369163a01ef0df78b9dc215cd0d77262194",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/5ad87369163a01ef0df78b9dc215cd0d77262194"
+      }
+    ]
+  },
+  {
+    "sha": "5ad87369163a01ef0df78b9dc215cd0d77262194",
+    "node_id": "C_kwDNS-7aACg1YWQ4NzM2OTE2M2EwMWVmMGRmNzhiOWRjMjE1Y2QwZDc3MjYyMTk0",
+    "commit": {
+      "author": {
+        "name": "June Choe",
+        "email": "52832839+yjunechoe@users.noreply.github.com",
+        "date": "2025-05-27T07:01:19Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-27T07:01:19Z"
+      },
+      "message": "Strip `srcref` attribute from constructor expression (#6472)",
+      "tree": {
+        "sha": "3c16d65579ceab3779bab1ec5ceb4de1c62df751",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/3c16d65579ceab3779bab1ec5ceb4de1c62df751"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/5ad87369163a01ef0df78b9dc215cd0d77262194",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoNWM/CRC1aQ7uu5UhlAAAyOIQAH5YsbxFxd56tfzC7l2z/Ob4\nLtiuR5Lj21l79jzTDsNXMToPuX+CZsBf9/76J/BMzeT9TlD+ndJm0V6rNz80v47O\nask/6YQHX5w7T4t/4NT+Yo39XwByt1r7PknS/MpFip6zUl3PfP457yE7P3MspB+N\n6Pj+dXUbeYFnBa2L4ojzdMp/9k2g1t1dz6whTrvVbgzF2B39RufhuC/6WjUfbQ06\nLArK+re4ZT08oIcLHGbYl3UXQ0CMX+cI+nReMid58JSFupHAJy3nA2M/doXva4JK\nHOo5oImtYhXeaYnrGD28rP9CLA89JbQOKzI/sr0zczvk44RXbggmXO44251l8LfX\n0GpvxtovNRczfhTsMDx3Cd0ckyDtDQjsu3xpPj65HCeZCXv1QEMIHyStH6t3qVwe\nbzBWcTTgUIvOq7FXLYlG1YzCZLfeERRkUJJCKj0+Oq6WI413OkxgjJf1F/2qQKOk\ntq3vqQwR85pGeY0lZvnAVEYkdijg636IrSOcqYyOHsFvhgrQ8VxRN9SIbFBZnB9S\nPZxOxhfgUAq7VeNV3zygs+zuvKYJrqlfSlqIJ0Li4v32YQn+9VppvTHwgFzQZ1w+\nG7UhHw4FEpyOfQOQUgjVlQVSODlGCe9zCiikTS2PBv+5S8DQl8U2xlYvj70qH27F\ngW7FOnsS9TXykPQRxG4I\n=aRHq\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 3c16d65579ceab3779bab1ec5ceb4de1c62df751\nparent feb39c627d0cfa05d4eb7a14e89bffa40e4e46ab\nauthor June Choe <52832839+yjunechoe@users.noreply.github.com> 1748329279 -0400\ncommitter GitHub <noreply@github.com> 1748329279 +0200\n\nStrip `srcref` attribute from constructor expression (#6472)\n\n",
+        "verified_at": "2025-05-27T07:01:22Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/5ad87369163a01ef0df78b9dc215cd0d77262194",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/5ad87369163a01ef0df78b9dc215cd0d77262194",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/5ad87369163a01ef0df78b9dc215cd0d77262194/comments",
+    "author": {
+      "login": "yjunechoe",
+      "id": 52832839,
+      "node_id": "MDQ6VXNlcjUyODMyODM5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/52832839?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yjunechoe",
+      "html_url": "https://github.com/yjunechoe",
+      "followers_url": "https://api.github.com/users/yjunechoe/followers",
+      "following_url": "https://api.github.com/users/yjunechoe/following{/other_user}",
+      "gists_url": "https://api.github.com/users/yjunechoe/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/yjunechoe/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/yjunechoe/subscriptions",
+      "organizations_url": "https://api.github.com/users/yjunechoe/orgs",
+      "repos_url": "https://api.github.com/users/yjunechoe/repos",
+      "events_url": "https://api.github.com/users/yjunechoe/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/yjunechoe/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "feb39c627d0cfa05d4eb7a14e89bffa40e4e46ab",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/feb39c627d0cfa05d4eb7a14e89bffa40e4e46ab",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/feb39c627d0cfa05d4eb7a14e89bffa40e4e46ab"
+      }
+    ]
+  },
+  {
+    "sha": "feb39c627d0cfa05d4eb7a14e89bffa40e4e46ab",
+    "node_id": "C_kwDNS-7aAChmZWIzOWM2MjdkMGNmYTA1ZDRlYjdhMTRlODliZmZhNDBlNGU0NmFi",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-26T11:31:40Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-26T11:31:40Z"
+      },
+      "message": "organise news (#6473)",
+      "tree": {
+        "sha": "af34c36333f8683d4e5fb2a961930d1c383cbfb4",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/af34c36333f8683d4e5fb2a961930d1c383cbfb4"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/feb39c627d0cfa05d4eb7a14e89bffa40e4e46ab",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoNFEcCRC1aQ7uu5UhlAAA7UEQAGHcvQx1ArAo7roqfynToyXQ\ng90qvjHxsv0WzT5HT0QbG3cGc60+tz11AKHh0j0Bp0w8NY6pI9/C2K68lf8OoCWd\n4zJ5uV9/6R1/hd6V3eQyUJz//BV2wzShPn5WiUj9o2cXYib9S9iBdDT3AOuvfNU0\nUDdQrWUb6RAWCN1qGGckUCcjijZ6b3J9gpTQMtGiSfeSiOn1v6dOBf/V6uX9FmaE\nL6wh5wRZTJC9ZwGqtbx25Kp5ppabwfrTNd1FFI509evF57iJij+rCamBB5of7xkM\nly0IFVKVmd06BGaBXYrZYE+MmBBcCWTZDrsTU9O6nylc/BcZCIkf7CQ9asFs3ZiM\n1fVse3i4gQ/2rKr/Ziib0cA0WjmpIeqnaMEaQuYd95bS6SLX3Ez39m0RR2N6Brj9\nK48QBIicHPkCY5FSY1Bgm4UAjS9NLvm7gPNTSOAo+/7GgoDIBoHZlhRZRD1V8FIw\nLj13MoN2M34jqHNK7nB5zOZ1AwEut/SrU9uI4+fvdKEjCHcpaL7YJKff+avTF0wZ\nGqi5vUPF98KyXSmn0JsHYtAywRrK1w0E5mBPh7hWipCX0kIRE8BGVZTANY7o4olJ\nOsBLSNOeeAXaXmwaqEWNEu3Q/ILv6LV5qu7GYXeJCJRzZSgXXCENwHpPXJBCHX18\nXCcayz38YzuJHwk6vxIV\n=3uWC\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree af34c36333f8683d4e5fb2a961930d1c383cbfb4\nparent 8f1054ebd14fa57ce6349a1c22827fa6468ff5f5\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1748259100 +0200\ncommitter GitHub <noreply@github.com> 1748259100 +0200\n\norganise news (#6473)\n\n",
+        "verified_at": "2025-05-26T11:31:44Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/feb39c627d0cfa05d4eb7a14e89bffa40e4e46ab",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/feb39c627d0cfa05d4eb7a14e89bffa40e4e46ab",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/feb39c627d0cfa05d4eb7a14e89bffa40e4e46ab/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "8f1054ebd14fa57ce6349a1c22827fa6468ff5f5",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/8f1054ebd14fa57ce6349a1c22827fa6468ff5f5",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/8f1054ebd14fa57ce6349a1c22827fa6468ff5f5"
+      }
+    ]
+  },
+  {
+    "sha": "8f1054ebd14fa57ce6349a1c22827fa6468ff5f5",
+    "node_id": "C_kwDNS-7aACg4ZjEwNTRlYmQxNGZhNTdjZTYzNDlhMWMyMjgyN2ZhNjQ2OGZmNWY1",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-23T09:57:43Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-23T09:57:43Z"
+      },
+      "message": "Fix reverse dependency issue with `scale_backward_compatibility()` (#6475)",
+      "tree": {
+        "sha": "094cc83fd2675ef58738e4ec7f85e913954b32de",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/094cc83fd2675ef58738e4ec7f85e913954b32de"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/8f1054ebd14fa57ce6349a1c22827fa6468ff5f5",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoMEaXCRC1aQ7uu5UhlAAAPH8QAB0/HbuoUj07bcof7Z+Zjmeu\ngqwb398jrzqcUUGBY3OjMdLOIWaxg0mP6Fu6R8XZVc9gGE6ZU4zeWXjg9dXEZp4/\nfL54x3h9vhSSo5w4jKOoKF3BF/7SMfoKdBWXx/ktFmzX08j6Z/VNZWs4uRlYpvDw\nvN9kaU+VoqdhrjQpS2w96KgZTppXD+jiMTjevIiYDx36mpEP+de4JRU34xRpSKKZ\nQflm2GSoE41mAvEG9H/uYetyy1FaCJFO88ghwsqjxGpn9WERcyWhAm5YTDfd2nw8\n2BdAqTkGGWJB1h9XAABTZ33rO6XK4UFefiOkP4T56auln8gYCsdclnxhvLzi4UM/\nH3icA4DqKdyBv51N4MRkSkyIrdVfz6+cpxABzBUxrc5NYLfWKFqjuU1hoVwCf6+u\n7sXbwimDFXz4jvh4LOhYaQViMEw5xB7vvP7MTDusH7BrSL6wyN4TvHDQIKVelWn5\nnLrStUYAmD81Q5E/NZENyRuOTHlSF9QyBDU4cFXNmmY3GDC6NRIIsL6ec0qHXgkW\nJExmHpyLk6KWQfReg+o7whNexr9W3Fk0eHaqCii+J/YTxuPf6omBU7y37KXxg5Tl\nT2YzoYerskRxBcKO3IRben6yR66/Af00yUx5NNushntq5ADDj6a8y8wWZnctHteY\nCFM7hAtCbrBxEoaiIjxC\n=9o5z\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 094cc83fd2675ef58738e4ec7f85e913954b32de\nparent 68ab7bf32d12cc5bc2bd93fc7f769700c2adefbe\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747994263 +0200\ncommitter GitHub <noreply@github.com> 1747994263 +0200\n\nFix reverse dependency issue with `scale_backward_compatibility()` (#6475)\n\n",
+        "verified_at": "2025-05-23T09:57:46Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/8f1054ebd14fa57ce6349a1c22827fa6468ff5f5",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/8f1054ebd14fa57ce6349a1c22827fa6468ff5f5",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/8f1054ebd14fa57ce6349a1c22827fa6468ff5f5/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "68ab7bf32d12cc5bc2bd93fc7f769700c2adefbe",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/68ab7bf32d12cc5bc2bd93fc7f769700c2adefbe",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/68ab7bf32d12cc5bc2bd93fc7f769700c2adefbe"
+      }
+    ]
+  },
+  {
+    "sha": "68ab7bf32d12cc5bc2bd93fc7f769700c2adefbe",
+    "node_id": "C_kwDNS-7aACg2OGFiN2JmMzJkMTJjYzViYzJiZDkzZmM3Zjc2OTcwMGMyYWRlZmJl",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-23T09:56:58Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-23T09:56:58Z"
+      },
+      "message": "Fix reverse dependency issue with facet labelling (#6471)\n\n* convert `check_labeller()` to `validate_labeller()`\n\n* add small test",
+      "tree": {
+        "sha": "0e779747b09c7faa97d3ef2e0dcfa26dc5e74ca9",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/0e779747b09c7faa97d3ef2e0dcfa26dc5e74ca9"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/68ab7bf32d12cc5bc2bd93fc7f769700c2adefbe",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoMEZqCRC1aQ7uu5UhlAAAOpEQAKPkPgBMhSrUeOb/0F3qz2kS\npKDugMnDu6n2vRbArvtXZ/FqXTXjtRtMlmsP4LVhEhYWqJTrHdwhBu65sC+obaO0\nkblnyfhsw9BReIiy1HtBEEIOCVdJ8KMqArOrenKhoghwpFz526GU2oCIZzYr0iz3\nk0GzhPvsPWnvhxq9cQnBR+bAgUDLq+D3aMwNXQNAxBNRYmk/JGXUjR2pzeLttobR\noxkbHewH2nHNL2aDbj+Jg8O0nbjj3L/SFOHeZ/OWH6mNGeJXKd5CaLqGXB/Z5bsC\nufWUpSpDwnGjr31Orb+a2JNMJzp9Y1b3un68NNiSDKSpe0sTwnFTBBUhEJf1Mrbv\nN2muLxIONuvj9YRl0+GyojpXxJgaiuDWWw7i9W5izCPIfdc+gpyd7Ix3p7E3gea0\nz8lX9exKoNx7I99smZjiGfLM0OBujGc2rhCyb5y31k4jm8E4sJyPu57MZU1IoywP\nuKAhni8QjuZ7oc7LoIM3LMWStZquw23iPklYY9mgnHTnrX6RRCRbLGXpXgDncPoB\nbv1PtTDza6bRmTwysK5X3CKGVkixtkcoESQU3Ec/EwIDFDM1b4WeJmmbNxadawi1\nP20dmAODpamwf0g8WwoVSFPhSWo0jI5Y1KH5ZmITcBbdR/d8AGbrV/5TnsMl1gDo\nORS7LjFn9XTCbfIJ9PLN\n=Mr9F\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 0e779747b09c7faa97d3ef2e0dcfa26dc5e74ca9\nparent b1c27f1d32f6c2f46606c4063d82d2736f287759\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747994218 +0200\ncommitter GitHub <noreply@github.com> 1747994218 +0200\n\nFix reverse dependency issue with facet labelling (#6471)\n\n* convert `check_labeller()` to `validate_labeller()`\n\n* add small test",
+        "verified_at": "2025-05-23T09:57:01Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/68ab7bf32d12cc5bc2bd93fc7f769700c2adefbe",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/68ab7bf32d12cc5bc2bd93fc7f769700c2adefbe",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/68ab7bf32d12cc5bc2bd93fc7f769700c2adefbe/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b1c27f1d32f6c2f46606c4063d82d2736f287759",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/b1c27f1d32f6c2f46606c4063d82d2736f287759",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/b1c27f1d32f6c2f46606c4063d82d2736f287759"
+      }
+    ]
+  },
+  {
+    "sha": "b1c27f1d32f6c2f46606c4063d82d2736f287759",
+    "node_id": "C_kwDNS-7aAChiMWMyN2YxZDMyZjZjMmY0NjYwNmM0MDYzZDgyZDI3MzZmMjg3NzU5",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-23T09:56:27Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-23T09:56:27Z"
+      },
+      "message": "Fix reverse dependency issue with scale `na.value` (#6474)\n\n* use regular concatenation\n\n* alright fine, *sometimes* use `vec_c()` jeez",
+      "tree": {
+        "sha": "b53361def409805571f996cd64e34438b7329745",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/b53361def409805571f996cd64e34438b7329745"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/b1c27f1d32f6c2f46606c4063d82d2736f287759",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoMEZLCRC1aQ7uu5UhlAAASKMQAFmn1FzE7Nf3g3bvKq005/yh\nE1J7MWH2+5KCCWJIXdPRb0qSXVBpmpoC9H5N4Y/3eGyAiReSA11FurfyW6LqkoS4\nUbofiZIwkYOFJu2Imutre7zXtfWVlFqnfnsW6RhhiMoP61jD4Ugl8kkrM2Q0gCwi\nQIXlc4aNnqIz7ABbPXesNGeKRjJk/wWsmeseL98yvbXVq69TGudt3fXXVj1FqO/x\n7hpwOSLvm7mlY6lYQLXCUt0vwMCMSaGkD23RtCZWXxWN2MOmv1S53m0SPOvA+/5h\niGjNhwTg4LbdT6ETD/zN4OgMeU0SeBtiFP79UPW+dPIrFSk26Nm0JLVFMOC7c3TS\npCksQ4vJvMIQ6P27szRmXtjKgZWavgMRV/9X3vPf9kK+tbP/gAZYt6r/vc+GROlg\n3/J632sGN7f5GtIMb4dSOhFSUF+CtYTj5YpLZo02CMlwKh04iLAm04AyKKIoofvZ\nl4gzIB+1eNO4A7yIonoH/gAXH3mGj3JWBL54ozVA6DhhsREJTFxi89wLmHvbP7eI\nhA7PD3WwgoGC6kaB9z+oHqNvWpuAlTw2Sww9zlVOR1Jz37WALgPAwXi4NUqi4mby\nK6mnZzwwMmDXp7/0Nub6Z6x3OnHm4kZBCufoA6aRg+RnorWrS8VwoBmh7F9THR9I\nQnSTq25gf5xG2LlZU4Iz\n=CV/v\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree b53361def409805571f996cd64e34438b7329745\nparent 4263d12de10f297b22b8a833f0c9658dad20713b\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747994187 +0200\ncommitter GitHub <noreply@github.com> 1747994187 +0200\n\nFix reverse dependency issue with scale `na.value` (#6474)\n\n* use regular concatenation\n\n* alright fine, *sometimes* use `vec_c()` jeez",
+        "verified_at": "2025-05-23T09:56:31Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/b1c27f1d32f6c2f46606c4063d82d2736f287759",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/b1c27f1d32f6c2f46606c4063d82d2736f287759",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/b1c27f1d32f6c2f46606c4063d82d2736f287759/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4263d12de10f297b22b8a833f0c9658dad20713b",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/4263d12de10f297b22b8a833f0c9658dad20713b",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/4263d12de10f297b22b8a833f0c9658dad20713b"
+      }
+    ]
+  },
+  {
+    "sha": "4263d12de10f297b22b8a833f0c9658dad20713b",
+    "node_id": "C_kwDNS-7aACg0MjYzZDEyZGUxMGYyOTdiMjJiOGE4MzNmMGM5NjU4ZGFkMjA3MTNi",
+    "commit": {
+      "author": {
+        "name": "Etienne Bacher",
+        "email": "52219252+etiennebacher@users.noreply.github.com",
+        "date": "2025-05-22T07:45:51Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-22T07:45:51Z"
+      },
+      "message": "Fix some lints (#6470)\n\n* init\n\n* revert change in import-standalone",
+      "tree": {
+        "sha": "2d8e537ba3c4122c4c64762f50a2ad6dc884cb91",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/2d8e537ba3c4122c4c64762f50a2ad6dc884cb91"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/4263d12de10f297b22b8a833f0c9658dad20713b",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoLtYvCRC1aQ7uu5UhlAAAjrsQAG8wqCjaY807I/YHTM0MbVVv\nJc2MVoGenCE453y/lAAYvLKFvRtbNAEgiWWTx5/KvRIKeFFgrq9D6zoeBd3Kx8Wn\n49J94y8y6zqWe0CdLSxOiCqHewEb92F2/bMSRG8kSaHIit4bDwkKDLP6XI+bliXh\nWjVmPwN9HKOPnYFQIHY216vViBroveQsFQbd0SIchVLsxBENKy9iC+/YMrBoC/lh\nvMBXqYVnPeyra8CaHo1vW8xpX92tEYH0rQllZOhYc2SEjamq7lOcElBICD4g6hzY\naSH3V5BssawI7k0ZKJUPNQ+Y7OWq04yrom8eTOtiOtPcKyfRmG/1o65NgfibSlG2\n4ddcfaIJwY6i0qWeuX0yi5dbnEWDGJB8Xo2j3V9scYe+Kgr2n7ivzITWVGDbH5zC\n+yFaTMOWCB4ekX11cI5v1ErSCEp1GgLfQg6/aO/WTA8RTfexKABY0SVUq4jxGnuQ\nOteWf1FNhub6k0gUdJ4Bp6AZ+qwCKx583rsj4yDlfDoWTOkucy8GcsXNlJe79CEs\npOTNR2AWMQf4bDnfWTVlapxAB/DcWB7Ppv3aOiC9WDP4cvaUKQX9NM9euUYGkUu4\nUNSTr1LeHDLDTHNkiiiJdAmbdG33XyHNIMTGjdlUby+CRNbTzobPY+uPiYohqEc9\nrheoQ/gJ+AD3grV+jpKG\n=FqU4\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 2d8e537ba3c4122c4c64762f50a2ad6dc884cb91\nparent 7fb57608ff250c46c18c01b3ae9aab4bf46dd092\nauthor Etienne Bacher <52219252+etiennebacher@users.noreply.github.com> 1747899951 +0200\ncommitter GitHub <noreply@github.com> 1747899951 +0200\n\nFix some lints (#6470)\n\n* init\n\n* revert change in import-standalone",
+        "verified_at": "2025-05-22T07:45:54Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/4263d12de10f297b22b8a833f0c9658dad20713b",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/4263d12de10f297b22b8a833f0c9658dad20713b",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/4263d12de10f297b22b8a833f0c9658dad20713b/comments",
+    "author": {
+      "login": "etiennebacher",
+      "id": 52219252,
+      "node_id": "MDQ6VXNlcjUyMjE5MjUy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/52219252?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/etiennebacher",
+      "html_url": "https://github.com/etiennebacher",
+      "followers_url": "https://api.github.com/users/etiennebacher/followers",
+      "following_url": "https://api.github.com/users/etiennebacher/following{/other_user}",
+      "gists_url": "https://api.github.com/users/etiennebacher/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/etiennebacher/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/etiennebacher/subscriptions",
+      "organizations_url": "https://api.github.com/users/etiennebacher/orgs",
+      "repos_url": "https://api.github.com/users/etiennebacher/repos",
+      "events_url": "https://api.github.com/users/etiennebacher/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/etiennebacher/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7fb57608ff250c46c18c01b3ae9aab4bf46dd092",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/7fb57608ff250c46c18c01b3ae9aab4bf46dd092",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/7fb57608ff250c46c18c01b3ae9aab4bf46dd092"
+      }
+    ]
+  },
+  {
+    "sha": "7fb57608ff250c46c18c01b3ae9aab4bf46dd092",
+    "node_id": "C_kwDNS-7aACg3ZmI1NzYwOGZmMjUwYzQ2YzE4YzAxYjNhZTlhYWI0YmY0NmRkMDky",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-20T09:32:26Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-20T09:32:26Z"
+      },
+      "message": "New `coord_cartesian(ratio)` argument (#6450)\n\n* incorporate `coord_cartesian(ratio)`\n\n* simplify `coord_fixed()`\n\n* improve information in error message\n\n* adjust documentation\n\n* add example\n\n* add news bullet\n\n* Don't officially supersede `coord_fixed()`/`coord_equal()`",
+      "tree": {
+        "sha": "3a299607e4139f326da60958435b98ede6e367d2",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/3a299607e4139f326da60958435b98ede6e367d2"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/7fb57608ff250c46c18c01b3ae9aab4bf46dd092",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoLEwrCRC1aQ7uu5UhlAAAJJoQAAzoZFpTIz9OFzctKX+W96eO\n68WYpBaUvUCZyqmS04UU1O0uA2Db9WiDfRNGsxWUyzy/iV1Z5S+FqIliGmaYagsx\nG25LIYVIxdp3/P/LHfRq+87nHkdq0tB8ugLnmJwV4DvkaQL8GNBTbp50lNa1j3Mu\nSfi/E3qcqsx1kwa1N9zfPjOr9J+ubJtpIc5Pg4HDSvH3mF6I9mnbPJSV4v2bFpA/\nSxgXQNKbCADbF6UNR9/1dUABj/VZtQP7Gb4GDsDuayCcBQBI5rC22n5TMXi7kEQ0\nNaIWqn9FWvtL4zoan8CIVcgH3D/zeyCak6s8qr9y2HkKVyxGLrEatht9Ly4fux4s\ntdHwW5VNMm7sBU++0mVnfXMbuYxShF6bvGaxVpJ7pxUFIF6y5Iaf5v240WiRV2n9\n/n+EACLZAUr0hlvOsOlzLlB8i71wK81idvEp5pOjFq47BYsTttlfOuW4i9VUxIw4\n13IHcC+lf+cWYvlXt9+kyAbfcavPs3Xr1kpw5rCGUNNJF7bY4gmvoW7zehTbWUo0\ng2JSIjD5r4E3HtPBdX5JjgzvO1sVMaPPKZZ8CJvCER/qnbMNgjx2y9okA+O2s9mw\niorwFjgTvlGKm7ZCJJR3Df0yHzr26yp3TlVBof8WtC00Vphoq7+M4Zdmdn7s5Ho2\nW0UV4az/ukIsr0dN2TJS\n=9z5e\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 3a299607e4139f326da60958435b98ede6e367d2\nparent d16c067e7c8ad4fd2cf6c9f8ced7f2549a1b7497\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747733546 +0200\ncommitter GitHub <noreply@github.com> 1747733546 +0200\n\nNew `coord_cartesian(ratio)` argument (#6450)\n\n* incorporate `coord_cartesian(ratio)`\n\n* simplify `coord_fixed()`\n\n* improve information in error message\n\n* adjust documentation\n\n* add example\n\n* add news bullet\n\n* Don't officially supersede `coord_fixed()`/`coord_equal()`",
+        "verified_at": "2025-05-20T09:32:33Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/7fb57608ff250c46c18c01b3ae9aab4bf46dd092",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/7fb57608ff250c46c18c01b3ae9aab4bf46dd092",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/7fb57608ff250c46c18c01b3ae9aab4bf46dd092/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d16c067e7c8ad4fd2cf6c9f8ced7f2549a1b7497",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/d16c067e7c8ad4fd2cf6c9f8ced7f2549a1b7497",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/d16c067e7c8ad4fd2cf6c9f8ced7f2549a1b7497"
+      }
+    ]
+  },
+  {
+    "sha": "d16c067e7c8ad4fd2cf6c9f8ced7f2549a1b7497",
+    "node_id": "C_kwDNS-7aAChkMTZjMDY3ZTdjOGFkNGZkMmNmNmM5ZjhjZWQ3ZjI1NDlhMWI3NDk3",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-20T09:23:08Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-20T09:23:08Z"
+      },
+      "message": "Relative legend spacing (#6431)\n\n* allow for relative `spacing` in `redistribute_null_units()`\n\n* null spacing counts as stretchy legends\n\n* dismiss global margins when stretchy\n\n* add test\n\n* add news bullet\n\n* actually test the thing we say we're testing",
+      "tree": {
+        "sha": "f63d8c5da0d00b79c010c2a7d57d78f60c67f6c7",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/f63d8c5da0d00b79c010c2a7d57d78f60c67f6c7"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/d16c067e7c8ad4fd2cf6c9f8ced7f2549a1b7497",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoLEn8CRC1aQ7uu5UhlAAAgbQQAFfqRcCWzrYesVvLkC3yW9/t\nZLY2HUsOkE7HaEbEAVmBf2d84oSVAEl8BhMY80yQZs+GUeqtAjqGZlsGKBlYOs56\nPDY2enbsdadvxmECQL9f/xW2Z2NPs+XrfYzBPk/vzcujvtMP4ujDIgRv7c83Fdh0\n2JumDvmRKzyPbD3VIAW3aSSkif+BNSwgCANUoLAUMvI8LYcErq1axwztG39KO9ar\n1NOxm697PuG1nDQIjWNtkTdIXbKYjH8adiGZx0ufrt7xxhlQan1WBpoIo4InPcEV\n6jZFycsuuOPW3LAwmlOWshRfoqrT5PZ2NdgCqol+SJkMmDmkihr8dE2chxRKQ+aV\nQqUyjYlFCiEbDcxlyKLgqH8NBXRvFIojEb5w4HR1zRE1+r2D5iEC4E9yE4E0SfSD\nbjmROSJ7UrUzIZMzQpDX6XX+fuUXJXEbsJNaYsz6ZU3FUfYIL6vy0xVN/CWOb/ww\njckGD2KuiFoYXY7wK0yjLdrvXSeQ1W7B7A6OrykAzxgcizeIX/hkaUZ6jWExX6kk\nU+nnyHVkuzW1USHXC+iTcjbbd4tqwV9ohOmLVRCFrPuA95sM4iv3PvMmnJKEMNg7\nrgqqof5QVBW7i3d/HZz9PQHBysol8cmsyPEulUtmbOnNOfP7fWxJSUZm80cQMYY9\nr7rYf0epwGXPH82yo8M8\n=lCEn\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree f63d8c5da0d00b79c010c2a7d57d78f60c67f6c7\nparent 8c86d97cce89acf861e05bb2d47fce77a7ae9419\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747732988 +0200\ncommitter GitHub <noreply@github.com> 1747732988 +0200\n\nRelative legend spacing (#6431)\n\n* allow for relative `spacing` in `redistribute_null_units()`\n\n* null spacing counts as stretchy legends\n\n* dismiss global margins when stretchy\n\n* add test\n\n* add news bullet\n\n* actually test the thing we say we're testing",
+        "verified_at": "2025-05-20T09:23:12Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/d16c067e7c8ad4fd2cf6c9f8ced7f2549a1b7497",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/d16c067e7c8ad4fd2cf6c9f8ced7f2549a1b7497",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/d16c067e7c8ad4fd2cf6c9f8ced7f2549a1b7497/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "8c86d97cce89acf861e05bb2d47fce77a7ae9419",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/8c86d97cce89acf861e05bb2d47fce77a7ae9419",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/8c86d97cce89acf861e05bb2d47fce77a7ae9419"
+      }
+    ]
+  },
+  {
+    "sha": "8c86d97cce89acf861e05bb2d47fce77a7ae9419",
+    "node_id": "C_kwDNS-7aACg4Yzg2ZDk3Y2NlODlhY2Y4NjFlMDViYjJkNDdmY2U3N2E3YWU5NDE5",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-20T09:02:37Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-20T09:02:37Z"
+      },
+      "message": "Fix bug in `guide_axis_logticks(negative.small)` (#6126)\n\n* ensure effective limits are sorted when negatives present\n\n* smarter defaults for `negative.small`\n\n* add news bullet\n\n* add test\n\n* use `scales::minor_breaks_log()`",
+      "tree": {
+        "sha": "b7638abee10e72c28ff9d4559a1906d4bc564b14",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/b7638abee10e72c28ff9d4559a1906d4bc564b14"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/8c86d97cce89acf861e05bb2d47fce77a7ae9419",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoLEUtCRC1aQ7uu5UhlAAAirsQACCR+qCUPq3Qvj+vzifSwGNH\nT5M+gmEs3OZbKnXpgU8ka0BO0quZJy3ei9IBwlrGTtBeKIpcYaDOSu5/7MKXisr3\ni0LpM4FUzkuns2KicI+pxIfeUCxWzuPe0hLyD9OaMbesgI8WPMGEBSUcgANISRsS\nzUGpDXogfujJrWqzrFiQjtTFXZFCPROwa5aorHW+x22QCQXt6PRKoJHN97zt2hyi\ny3/vEAnwKTgGr2/jFIMK8iyYCLzbRxMwCdxcmK+9dO2HG408ICcNBfu72Ulp2P9J\nDMw3+AFdQyFa0HAUfb4jk++4mlAy1B7teEGQCmePuB/io48rG29RC7CKgYWyHjsm\n30Q5s+1b9n01qBXzAXdjfT7+qRjyLYoLGWLZNj/BYk1B4rvU4N7otDI/o8xdiIVv\nZumn1/t12DdLt4kRB9NG+1Aj+nMY9xX/+5++Jix2TBoJIlPpIP0M/QvWrHCRc329\nAVbUyPIFkqx/ghb5DrmyPM+UEdObQHFFmUYUuXf8OWkNZ5bi0rd2t5trEeAC6tWM\nbfp/AUkav8uTTZ+md60+W/05h8upzDq4U9F7CEIdhLSGaBzSDSmOT0DfWyD1T37N\nHSEjxk1Xf8MseW2gui7we5levxk6Wen8Xpsa1KtnPRJO1+fi1vSqwZFom43Chvxm\n9lfrVw62bZJK6ypB5lmD\n=TbGc\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree b7638abee10e72c28ff9d4559a1906d4bc564b14\nparent 109d049afa4529766738ad7b5fde2acd615f01f7\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747731757 +0200\ncommitter GitHub <noreply@github.com> 1747731757 +0200\n\nFix bug in `guide_axis_logticks(negative.small)` (#6126)\n\n* ensure effective limits are sorted when negatives present\n\n* smarter defaults for `negative.small`\n\n* add news bullet\n\n* add test\n\n* use `scales::minor_breaks_log()`",
+        "verified_at": "2025-05-20T09:02:41Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/8c86d97cce89acf861e05bb2d47fce77a7ae9419",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/8c86d97cce89acf861e05bb2d47fce77a7ae9419",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/8c86d97cce89acf861e05bb2d47fce77a7ae9419/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "109d049afa4529766738ad7b5fde2acd615f01f7",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/109d049afa4529766738ad7b5fde2acd615f01f7",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/109d049afa4529766738ad7b5fde2acd615f01f7"
+      }
+    ]
+  },
+  {
+    "sha": "109d049afa4529766738ad7b5fde2acd615f01f7",
+    "node_id": "C_kwDNS-7aACgxMDlkMDQ5YWZhNDUyOTc2NjczOGFkN2I1ZmRlMmFjZDYxNWYwMWY3",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-20T08:50:32Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-20T08:50:32Z"
+      },
+      "message": "`geom_raster()` fallback for non-linear Cartesian coordinates (#6383)\n\n* exclude non-linear Cartesian children\n\n* simplify case\n\n* use snapshot test",
+      "tree": {
+        "sha": "984cd03892ca2142d831e6e82d7ee7f2a09495c5",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/984cd03892ca2142d831e6e82d7ee7f2a09495c5"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/109d049afa4529766738ad7b5fde2acd615f01f7",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoLEJYCRC1aQ7uu5UhlAAA8OMQAGqb37i1get0YfD6gh36ZtYy\nFRNjcf1GKQYt4H7AaqYHuBuohPoMkrJYzbdWSvVyaOq+EzT5+ZGTzMJM7LnBH5Yz\n8pZZWZwvSDPJiVjQI2+2H3pvQnRFWPgQLAi/Hii/7AvgefpMogfQBJFGrfh/kmW8\nF/7Bs5179cAwAdLNJFJKgB3yjeNhG4r6qsNI1jtZL1rXU2AZ8Wizdcy9gAWgexbm\nDBNgiXr7dXYj+Z2me8x9rKhYUTNCoaWd9ORKVt1YwR6PPvbBtgCOim4OQ0Vut7sf\nnaQU7hhRncl40BDURzH+RFWD2rG9fq2A362RKeVJZDLGuxRPLujvaQ1TiexFWicJ\nWepi3E25g1sCs4Y1tdR0gs2EfuyViJezUMlDsnbDGDuZdnJEoQJQlY8mgDeNLfOU\nBIaxXirxEBuTCAkfC21aREgKIKkhkspFAVGt9IqXEes1YqCWLckA/ET+eE7LXnrE\n49bbe+Zoo5FgFGVUHU2iGEXxY/cdt3cEmhgyCGDWQowhVb2VFXvKTS33Bqu9fj5Y\nyhuxJbpnwRa4e0rRzPqyeC+EU0YdTiI2e0u6UhoCI97e+0QTrMokRfCW+c8Aw4FB\nMK/rc91XzAwSDwBYc/ryF04BIzXUF+ZKVIMkxAehMTQ3RZRrhY1TgF2VxsyrpMRs\nibnEZ7iD2l8yMbbAIH8K\n=v+8+\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 984cd03892ca2142d831e6e82d7ee7f2a09495c5\nparent 3914e134fe01151d1fbe3603cd3cfe97181d1161\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747731032 +0200\ncommitter GitHub <noreply@github.com> 1747731032 +0200\n\n`geom_raster()` fallback for non-linear Cartesian coordinates (#6383)\n\n* exclude non-linear Cartesian children\n\n* simplify case\n\n* use snapshot test",
+        "verified_at": "2025-05-20T08:50:37Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/109d049afa4529766738ad7b5fde2acd615f01f7",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/109d049afa4529766738ad7b5fde2acd615f01f7",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/109d049afa4529766738ad7b5fde2acd615f01f7/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "3914e134fe01151d1fbe3603cd3cfe97181d1161",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/3914e134fe01151d1fbe3603cd3cfe97181d1161",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/3914e134fe01151d1fbe3603cd3cfe97181d1161"
+      }
+    ]
+  },
+  {
+    "sha": "3914e134fe01151d1fbe3603cd3cfe97181d1161",
+    "node_id": "C_kwDNS-7aACgzOTE0ZTEzNGZlMDExNTFkMWZiZTM2MDNjZDNjZmU5NzE4MWQxMTYx",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-20T07:33:54Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-20T07:33:54Z"
+      },
+      "message": "Upkeep spring 2025 (#6440)\n\n* update last upkeep field\n\n* bump required R version\n\n* replace `%>%` with `|>`\n\n* Convert some simple anonymous functions to shorthand\n\n* add ROR\n\n* bump licence year\n\n* tidy description\n\n* tidy GHA\n\n* document\n\n* exempt `cut3()` from short function form\n\n* redocument",
+      "tree": {
+        "sha": "7d1e4adc30ed7ed38401a760320c5441d8936793",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/7d1e4adc30ed7ed38401a760320c5441d8936793"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/3914e134fe01151d1fbe3603cd3cfe97181d1161",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoLDBiCRC1aQ7uu5UhlAAA5B4QAJmgXbhiHVDoep9OJPYyQ8lx\nAGMUIm4Vyro9fx/41snqnwokHtnH4sOB47LGSrSUOG0AQX54eMOVsCVV5RvVWn66\nxG8A9e5yBOYxCPweE5ubzwTO8HU1ajMIzGll4SvoIq2uWsG2HgLaInRmZo64Yd4D\npbfjd81uDv483hIpvZLFMRNvJXRa6XkLMZ+bvLkczcAx/OspdvqEK2Ucn6+FA0EQ\n3r4M95bpLLJLUlq9yKZx4SwvOeiZ/VRdcX681X9XDjAns2j/hkRx+kYTtATsOUIH\n3teotxYTGhjUqI4VEmf4LdXbY55FaE118cVhGBHjIS/pI7hKXBPg1vkbyBA0OLVR\nqMOK/NlmKOt0CBX0KJIql2OZDxUq5Tp2FXrtX3Qk5wOOwEpaofsgKrPyxOi/TJcP\n8ghMvEQD76c3FViU1K0XzvRHz3mxg+EPE445APS5lHmKXAlz9MxJRrSpUJXEuIb3\nzwql/G0H0u/lZzYqh0MOXHhyMs7Tpw95AlVvC6rE+2Cewh/DkE4h4RP7bXcXLOXb\nBz2cTgx7d/fm4JVIvvmFvdlwOdT5HP4SjizSnA2AxRZVKmwNnSlfKW9/TBstRO4k\npKz9UKnf9MSBABtrfGpkA+QG/COVB32iErD2HPt4V+/pCJRzgMj92x9XMOWsqs0m\n51MleSPKOlYlCiNzBjdz\n=Egwa\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 7d1e4adc30ed7ed38401a760320c5441d8936793\nparent 4330f9b1b63b111d893e3616d0b99821cb699813\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747726434 +0200\ncommitter GitHub <noreply@github.com> 1747726434 +0200\n\nUpkeep spring 2025 (#6440)\n\n* update last upkeep field\n\n* bump required R version\n\n* replace `%>%` with `|>`\n\n* Convert some simple anonymous functions to shorthand\n\n* add ROR\n\n* bump licence year\n\n* tidy description\n\n* tidy GHA\n\n* document\n\n* exempt `cut3()` from short function form\n\n* redocument",
+        "verified_at": "2025-05-20T07:33:58Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/3914e134fe01151d1fbe3603cd3cfe97181d1161",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/3914e134fe01151d1fbe3603cd3cfe97181d1161",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/3914e134fe01151d1fbe3603cd3cfe97181d1161/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4330f9b1b63b111d893e3616d0b99821cb699813",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/4330f9b1b63b111d893e3616d0b99821cb699813",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/4330f9b1b63b111d893e3616d0b99821cb699813"
+      }
+    ]
+  },
+  {
+    "sha": "4330f9b1b63b111d893e3616d0b99821cb699813",
+    "node_id": "C_kwDNS-7aACg0MzMwZjliMWI2M2IxMTFkODkzZTM2MTZkMGI5OTgyMWNiNjk5ODEz",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-19T13:24:05Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-19T13:24:05Z"
+      },
+      "message": "Supersede a few things (#6449)\n\n* Use `coord_radial()` in examples\n\n* move and merge docs to `coord_radial()`\n\n* slap a superseded badge on `coord_polar()`\n\n* supersede `expand_limits()`\n\n* sprinkle `signal_stage(\"superseded\")` all over\n\n* mark `type` argument as superseded\n\n* supersede `facet_wrap(as.table)`\n\n* supersede `labs()` variants\n\n* fix dumb mistake",
+      "tree": {
+        "sha": "6d01a909bffba858b6ba7a0daa8dc0c4daaafb40",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/6d01a909bffba858b6ba7a0daa8dc0c4daaafb40"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/4330f9b1b63b111d893e3616d0b99821cb699813",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoKzD1CRC1aQ7uu5UhlAAAz38QAC4s7MXno0tpMlY3TfqkpLGs\nUdtDBQTazgrvF+wvd2DOJvrYNiv2N7Asw5gn0pV0xRmWAROpPirvxlpqlcph4W4j\nmyw/bba5zQQl5eD6LoIF3+fd1idhFWHDpEmNjvWChABYM4g1bO96CMY3YNAAEkzs\nnUzsWgfeoaY2PWTyXk6B8lKzC414hCRwuLHAEgGCgv960p+Vr20droJKX/b5shG7\npSQeYUxvQJrR0bAEJUtuWHZaJ/MYWPwGdIAQd5++W755uHtxw2U3gwJWMvKv4DlN\nZCu3UI42JHl97jRglEnqjjRQU1UrmblS3bub1ehoIuL6Mruuell93dSh/QjJhsey\nDUzliwWEhizWbK4/YNDn6bf/4ZgdAPgxBR34+dZJxigKgN+tKoOcwu0rE1mAYa3i\nYP/w3iVGLKS2CJyuVfwATl9bjdT6olk2IqPOLDAluZ5RWPTb4lOF/cC00+uRcJZq\nYyIZsbDVh5sNgkj0wuGPZPc6HT0h+wdlSX0+EpjGFPipEVXOQWGbH5yiJ5l2Lg7B\n6wp9VazsCbqeOvtSXLnSsHpnGUB/rpQhl+1VrfSQiqYUH76lTsT5qFdVW7aAhHCG\nScXTsj2lm/Rg5o5U6IFsR4yhbtgV/1SuDlqSXCLyL99GUNegOuP7EQFfDS+BaIyX\nK7Bm+LgNMklNho2/k0+p\n=6OLN\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 6d01a909bffba858b6ba7a0daa8dc0c4daaafb40\nparent 9383d2a7a63a05bf4489529d939714dc5e93fd1a\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747661045 +0200\ncommitter GitHub <noreply@github.com> 1747661045 +0200\n\nSupersede a few things (#6449)\n\n* Use `coord_radial()` in examples\n\n* move and merge docs to `coord_radial()`\n\n* slap a superseded badge on `coord_polar()`\n\n* supersede `expand_limits()`\n\n* sprinkle `signal_stage(\"superseded\")` all over\n\n* mark `type` argument as superseded\n\n* supersede `facet_wrap(as.table)`\n\n* supersede `labs()` variants\n\n* fix dumb mistake",
+        "verified_at": "2025-05-19T13:24:07Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/4330f9b1b63b111d893e3616d0b99821cb699813",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/4330f9b1b63b111d893e3616d0b99821cb699813",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/4330f9b1b63b111d893e3616d0b99821cb699813/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "9383d2a7a63a05bf4489529d939714dc5e93fd1a",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/9383d2a7a63a05bf4489529d939714dc5e93fd1a",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/9383d2a7a63a05bf4489529d939714dc5e93fd1a"
+      }
+    ]
+  },
+  {
+    "sha": "9383d2a7a63a05bf4489529d939714dc5e93fd1a",
+    "node_id": "C_kwDNS-7aACg5MzgzZDJhN2E2M2EwNWJmNDQ4OTUyOWQ5Mzk3MTRkYzVlOTNmZDFh",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-19T13:23:40Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-19T13:23:40Z"
+      },
+      "message": "New roxygen tag: `@aesthetics` (#6437)\n\n* implement `@aesthetics` roxy tag\n\n* Use new tag\n\n* redocument\n\n* add news bullet\n\n* add roxygen2 to Suggest\n\n* omit `ggplot2::` link prefix in ggplot2, but not extensions",
+      "tree": {
+        "sha": "05135b82d8c17626efe99e06cb0d87fc05ee8cbf",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/05135b82d8c17626efe99e06cb0d87fc05ee8cbf"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/9383d2a7a63a05bf4489529d939714dc5e93fd1a",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoKzDcCRC1aQ7uu5UhlAAABn8QABPN22gX2ZvU1OfOqO9S2VU0\nTHarWsv3oBBKR9DiRLNvn7fvTDXYuY/ctftD+abpJqtctRvCZB4HsqDrk4Em/IUf\nvKWf412jPaPzRz0FAatZMiyoetIwfKmOlF4PXEp3ZsD2GwVqEnxZZgtC5n3bihGj\nF0WWSD4AQPUuq6kTYRjqtlaDOBPHw6GGIoTxnc4wdHH9IKsiqVEDDmAuN4J1D62A\nQEUuYY4Gxmsf88STBIGrpNmzpl1i6drKerAps58HKF/OCmEuNvu8s4jJfg614plc\nQQD2xQwArraZHlQsEho7WJiGaKjiOLg9iT5rSSKAMzMO5i63E3hBlzIKZ8m76qo5\nuZGE4EMOVJgS6GCeDWQDX+BPXeIjXbi5i/t0CkcEcYq6GP/zrCF4Dm5AopNHoz7M\nOwNOqQyaUOYvDyh+F9FB3aBv+YTZTgIyS/brcAmq8UoHiSTvL/WEStbIgiC6BYVT\nvWCOxN2vjEqYaNnTUUqr6uXA1cWDn0iWRugTiN/82wHp3MC3zFXTXe+Pl6ONgpdY\nhJaqPjoLGQy/9gx3B9pgZOdJc7vKalp7lZPqq03rpwaym8heK3jtoxeScBDBRhRb\nqtcIlKRM7ihlnkX3HilKNAxaueThOpI7g1TCtORJxf8cS1JhsUJP97SzqxXJ2q5k\nESBdGnI2MYD5liZt36+U\n=AtMQ\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 05135b82d8c17626efe99e06cb0d87fc05ee8cbf\nparent 863cb95eadd160daae7668f9341f90290834822c\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747661020 +0200\ncommitter GitHub <noreply@github.com> 1747661020 +0200\n\nNew roxygen tag: `@aesthetics` (#6437)\n\n* implement `@aesthetics` roxy tag\n\n* Use new tag\n\n* redocument\n\n* add news bullet\n\n* add roxygen2 to Suggest\n\n* omit `ggplot2::` link prefix in ggplot2, but not extensions",
+        "verified_at": "2025-05-19T13:24:07Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/9383d2a7a63a05bf4489529d939714dc5e93fd1a",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/9383d2a7a63a05bf4489529d939714dc5e93fd1a",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/9383d2a7a63a05bf4489529d939714dc5e93fd1a/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "863cb95eadd160daae7668f9341f90290834822c",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/863cb95eadd160daae7668f9341f90290834822c",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/863cb95eadd160daae7668f9341f90290834822c"
+      }
+    ]
+  },
+  {
+    "sha": "863cb95eadd160daae7668f9341f90290834822c",
+    "node_id": "C_kwDNS-7aACg4NjNjYjk1ZWFkZDE2MGRhYWU3NjY4ZjkzNDFmOTAyOTA4MzQ4MjJj",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-19T12:39:59Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-19T12:39:59Z"
+      },
+      "message": "only replace when actually present (#6448)",
+      "tree": {
+        "sha": "be5ada66da1c0463eac0e5a2e515904f6f017dcf",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/be5ada66da1c0463eac0e5a2e515904f6f017dcf"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/863cb95eadd160daae7668f9341f90290834822c",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoKyafCRC1aQ7uu5UhlAAAlxYQACqdZIQjeSVlbjL8KYPttMHV\nMx6ELDnaYNKRH5q8dUbaW1aNpZcjZwZTAiL2NXieRA8aeCYZ0BsLQGAVHEztT8gm\nqg2r8C7H/CIRhZnpKjNVl8iTNJTbK8dYJ5mq+IyBorKMCyxcbCP669uhIFeWQCMm\nYbCFT1Zf9vCgig47kkrCjcrhHC+o36vmuEhhu8mcYaxbFBesGGQ4VZLFVPFM0JQM\nS+kHrGeJCuPr9Lw77xtSj6CHLINIQivHHjShOZgyr99unzIM4OIAvCSueDHIlJJo\nWLQfYicl/JE0kLWLm9BmQxyqLPlfAgQKMy8QY+BQIS9tYmRJo7OU4uikKOw2zN9C\n0J0G7olcP174IITbPW6oMpKvL9A4Tp3UsbPzrLH0+NLaHFQNpdUE8NKggGJF1fdq\nlmCATclGB7Xh1suzO7qeQOGhuskqEUr9LJI968LJOvCqCDfKRlr9N2pvNrD1O0uc\nCWPjNcOsP8ma23IYtSCU0uL5ZCulLrrssirHZN/+B1W3QZ6UcVs0Xbhi6AiE560H\nRCa7PdWVmS+cc0MEu2Fys8OwCMi7s8YVTnQkGBhBT0HxaNIhwgj9U9XUiOyHGPLR\nNac/LVgIK1zwW/2zKYFE4JX+Xeg5PTVwbDlnpCy1gl3AFGDRNvZEYod/2c0qRd45\nZWY5lb5rBhoo4Ab/Rf77\n=/1uU\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree be5ada66da1c0463eac0e5a2e515904f6f017dcf\nparent 2bce668dc0e8cc40eaed0af3059d9d4e9a48e4c8\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747658399 +0200\ncommitter GitHub <noreply@github.com> 1747658399 +0200\n\nonly replace when actually present (#6448)\n\n",
+        "verified_at": "2025-05-19T12:40:02Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/863cb95eadd160daae7668f9341f90290834822c",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/863cb95eadd160daae7668f9341f90290834822c",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/863cb95eadd160daae7668f9341f90290834822c/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2bce668dc0e8cc40eaed0af3059d9d4e9a48e4c8",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/2bce668dc0e8cc40eaed0af3059d9d4e9a48e4c8",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/2bce668dc0e8cc40eaed0af3059d9d4e9a48e4c8"
+      }
+    ]
+  },
+  {
+    "sha": "2bce668dc0e8cc40eaed0af3059d9d4e9a48e4c8",
+    "node_id": "C_kwDNS-7aACgyYmNlNjY4ZGMwZThjYzQwZWFlZDBhZjMwNTlkOWQ0ZTlhNDhlNGM4",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-19T12:39:28Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-19T12:39:28Z"
+      },
+      "message": "Only RHS-formula accepted as lambda function (#6385)\n\n* only cast RHS formula to function\n\n* add test\n\n* don't cast `bquote()` to lambda functions",
+      "tree": {
+        "sha": "45ffc9c0cac76b34d55411d7a0a4c6ac23e10f88",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/45ffc9c0cac76b34d55411d7a0a4c6ac23e10f88"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/2bce668dc0e8cc40eaed0af3059d9d4e9a48e4c8",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoKyaACRC1aQ7uu5UhlAAAFggQABPb9RumM1BCI4h7WbZrsq20\nQLm6uQJJJ+k6il0D9vmnzGLh4QtaAAkL3eQukCyBRjSFkiiOMdPy/Ote+rQP2YTy\nHvcE3j9/T2BzrltfkiZdjvV9k9fQgSG9sTpTLUU26A54WjAuca5wnr1FKaaL5Grb\nhXGtaulfYTvCTO7Jo1RqUNmtMVvpykT8sjPjelnGSSr260LGBrCmPvAZtQAg6gk4\nTT0NZEPdLQU3uDklAHuJY/tKvJn10zQA8Jljy9DQIAl7/wgf5gUP1nIrl8lPKLk6\n63jd7bkNTXdnlvbjvMH1Ce1OBPL8QdU4Ud7muai6DJ0icbk/IF82NetgKGq/JKne\nW4yrdOVZYZZxrbvDCY7xSgV1H/1hRfqXJ6hnvdLdkXZjqo57Lb7kZAM1Ix1Du0Ft\ncrhHvn46EGwvLh3Igoigml2eeJL+AyLYZcKJRcRV2B8KWwPsd9uNILhKGMb+ZNA2\nSkMpMR8fZmGt+h7gJS8KblyesEAvdVVfPk2TVEnXjavTheoREPr89YDREOiFDQaL\nRzqLzArWgh7Jz15kdodPw54r14egWFB/ea+ORlGARZAIKl73avYTkwM5CnTyEexA\nfKNwt52ly64gRuXX5sBlgVJbXcsiLFfB5B+xy/njRlBd/PkrfEpBrHD0Y8fGxSLy\nlxfNUBhbDDdukj8oJZBz\n=hxmw\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 45ffc9c0cac76b34d55411d7a0a4c6ac23e10f88\nparent a583f0e693d8f1ecd54e65bc69dd499137a710d7\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747658368 +0200\ncommitter GitHub <noreply@github.com> 1747658368 +0200\n\nOnly RHS-formula accepted as lambda function (#6385)\n\n* only cast RHS formula to function\n\n* add test\n\n* don't cast `bquote()` to lambda functions",
+        "verified_at": "2025-05-19T12:39:32Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/2bce668dc0e8cc40eaed0af3059d9d4e9a48e4c8",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/2bce668dc0e8cc40eaed0af3059d9d4e9a48e4c8",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/2bce668dc0e8cc40eaed0af3059d9d4e9a48e4c8/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a583f0e693d8f1ecd54e65bc69dd499137a710d7",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/a583f0e693d8f1ecd54e65bc69dd499137a710d7",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/a583f0e693d8f1ecd54e65bc69dd499137a710d7"
+      }
+    ]
+  },
+  {
+    "sha": "a583f0e693d8f1ecd54e65bc69dd499137a710d7",
+    "node_id": "C_kwDNS-7aAChhNTgzZjBlNjkzZDhmMWVjZDU0ZTY1YmM2OWRkNDk5MTM3YTcxMGQ3",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-19T12:38:35Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-19T12:38:35Z"
+      },
+      "message": "add new examples (#6442)",
+      "tree": {
+        "sha": "a6b8404794784d0b55f8f8c9f0f89b2fac44bbc4",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/a6b8404794784d0b55f8f8c9f0f89b2fac44bbc4"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/a583f0e693d8f1ecd54e65bc69dd499137a710d7",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoKyZLCRC1aQ7uu5UhlAAAsikQADU3IwPZvmZR+yPYfQA/s/Z5\nn1sro/Z7ZmHOksOuYTc+w8ajRsrZYcw+8XCVYvSskOpoPz1fDxW587em4EbTB/p8\n0M0es7cBHdXXxhIacuq0CCFk47v5w0wy4Cb4kZXnVui4t3PSkx6bAlqNfX8upx41\nb+kfJdnWkhoMa1wtstS40vdbvTN8MzvOhtj+v2WEC589iEo97ao35mpc6y5uVSeD\nFui4/j0bEiLQvRwPsKbzCOq89fMvEeqnS8F62ZGNrW+aznHlzpWdmCFsC7mWMQSr\nJoOnLJB+3oFdpcSd/BJYuI0QjoqOlSihR0dUhYuM/0m2IWVeP0YqZ6qCGujYh7b0\nrOlJTMI+vnzRd2cTn/IZX6q7xj4cYkZ3A7FrcVxqqMJ20HEZxiu1mcoT8ixeBReE\n2psbKufjNBSXouV+/zN7rPwh7hCfZqsURptAz2emig11ZvlYvh1Uc6/uDgMrxf8p\nYoYw1SeKoKb7Ptqwx4HBaeptsEVVU+YIJxzZ/T/cT/19yJTL4BOMorXvsKCUW8KL\nYoixf2g8FNi2qeqM0mp8LOv7fLdADHA+2I02XBbh5h5MLr44py80dof9Y6nZTCgt\nD+4FRdB+ahgHrb5GQLxql/cr4YVuZsnIL+G5Pdp/7SnwBNG5AU7GNN0dec/v4ZGC\n8zQk0Ro2UU9wCnHFoHn4\n=wGNZ\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a6b8404794784d0b55f8f8c9f0f89b2fac44bbc4\nparent 6cad87d95f2b9fb52fef4247d0454e877d32d9bc\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747658315 +0200\ncommitter GitHub <noreply@github.com> 1747658315 +0200\n\nadd new examples (#6442)\n\n",
+        "verified_at": "2025-05-19T12:38:39Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/a583f0e693d8f1ecd54e65bc69dd499137a710d7",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/a583f0e693d8f1ecd54e65bc69dd499137a710d7",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/a583f0e693d8f1ecd54e65bc69dd499137a710d7/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6cad87d95f2b9fb52fef4247d0454e877d32d9bc",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/6cad87d95f2b9fb52fef4247d0454e877d32d9bc",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/6cad87d95f2b9fb52fef4247d0454e877d32d9bc"
+      }
+    ]
+  },
+  {
+    "sha": "6cad87d95f2b9fb52fef4247d0454e877d32d9bc",
+    "node_id": "C_kwDNS-7aACg2Y2FkODdkOTVmMmI5ZmI1MmZlZjQyNDdkMDQ1NGU4NzdkMzJkOWJj",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-19T12:38:08Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-19T12:38:08Z"
+      },
+      "message": "Watch potential partial matches in Geom/Stat parameters (#6428)\n\n* use snapshot test for partially matching arguments\n\n* protect against `arrow`/`arrow.fill` partial match\n\n* protect against $n partial matches\n\n* protect against $method partial match\n\n* protect against $fun partial matches\n\n* fix other partial matching\n\n---------\n\nCo-authored-by: Yunuuuu <yunyunpp96@outlook.com>",
+      "tree": {
+        "sha": "393c4e8f6067f6c7eed8575f4fe18f2aa1596771",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/393c4e8f6067f6c7eed8575f4fe18f2aa1596771"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/6cad87d95f2b9fb52fef4247d0454e877d32d9bc",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoKyYwCRC1aQ7uu5UhlAAASoMQADFKhVSnynvpoduHxjEX6Q53\nLdOdFNakyGpbr8jDcMrf3RfuVJuKFsBnb3tkG4eC9tDq/605D1+5nihqQmxTUdCB\n7B5eewwM7Qi7LAwAqjWSQomW+lDhxLCuxpi1T9rZyzR5IW2ktAhVldCdjVJ64AAd\nmroqLDREklIJc1MdotplxdDda3HR2+0WfpyosPyhcGa3KP1Kmk+2W6GU/HMpMRrO\n0xUS8I3Xa3AZRw+weTyanw/0zCOrg1fqs5gHaSWST5Hu0ObAWeirzS3YEEaDChTA\n28gQwCC+/KB5G2sirvQuc8QCq5sMZ7/6O/x1YHNqOUEjiuhxxaoKRMzKPH/ryuIA\n1nV6XvhTBQckCc8e3AABjGJoxMtESJQW+bxcY0Z2xrOTYN5rtRRiK5UV/MgeSS1x\n8O5DyHA+KuUwnSFlHpznvjE8PXsIrp01dHTmhhz0btxIU/AVxdMJG2B3KFN52cT4\n5fmRRcV9m8v19EDfdQK9f/Z5mDbu+J688afjA70b502fRU7PgMhkmES5+pdzOYFY\n2nv2dPw8w+GMD6coQP2AomY0fyGRY8sMdWj3cRc/hBSFDEhravtqJTMArFfki643\nf+d28iVKEu2Y6EVgoGKzVVubRV4pT59R6j0NtFtOoiqJXX1em9gU4H++1TVGeCdY\nWspnUcx1PHFF4LPZQy82\n=hJq7\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 393c4e8f6067f6c7eed8575f4fe18f2aa1596771\nparent 0d9c2982411949c75f9a249eeba6be3c596526d6\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747658288 +0200\ncommitter GitHub <noreply@github.com> 1747658288 +0200\n\nWatch potential partial matches in Geom/Stat parameters (#6428)\n\n* use snapshot test for partially matching arguments\n\n* protect against `arrow`/`arrow.fill` partial match\n\n* protect against $n partial matches\n\n* protect against $method partial match\n\n* protect against $fun partial matches\n\n* fix other partial matching\n\n---------\n\nCo-authored-by: Yunuuuu <yunyunpp96@outlook.com>",
+        "verified_at": "2025-05-19T12:38:16Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/6cad87d95f2b9fb52fef4247d0454e877d32d9bc",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/6cad87d95f2b9fb52fef4247d0454e877d32d9bc",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/6cad87d95f2b9fb52fef4247d0454e877d32d9bc/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "0d9c2982411949c75f9a249eeba6be3c596526d6",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/0d9c2982411949c75f9a249eeba6be3c596526d6",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/0d9c2982411949c75f9a249eeba6be3c596526d6"
+      }
+    ]
+  },
+  {
+    "sha": "0d9c2982411949c75f9a249eeba6be3c596526d6",
+    "node_id": "C_kwDNS-7aACgwZDljMjk4MjQxMTk0OWM3NWY5YTI0OWVlYmE2YmUzYzU5NjUyNmQ2",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-19T12:33:31Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-19T12:33:31Z"
+      },
+      "message": "Rename `borders()` to `annotation_borders()` (#6399)\n\n* extract borders function\n\n* rename `borders()` -> `annotation_borders()`\n\n* propagate name change\n\n* deprecate `borders()`\n\n* document\n\n* remove unrelated example\n\n* adjust pkgdown index\n\n* use `annotate()` to avoid propagating labels\n\n* add test\n\n* add news bullet",
+      "tree": {
+        "sha": "48803e8f5a1546fd632060568d9763211f5b7a93",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/48803e8f5a1546fd632060568d9763211f5b7a93"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/0d9c2982411949c75f9a249eeba6be3c596526d6",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoKyUbCRC1aQ7uu5UhlAAA2JQQABAEAcf7B44od8HFNFaYEgnf\nqoa2YyuxaGF+guQ/fRumV4ce4Ezq9oO81CJYR44aUMy+GgAw67olwhIZqWf7g3Lz\nhcVTrdsxLrQC6dRBv6XxB0q56/5tXHDjkyT+fOIZqKbPBC3YOvBdPmNRL4tVjF4i\n+IW7Zv2hSzeCeWU3tclMNWOtNwZo/bFG5zWrgEmBB4dFnesuPO0KniRRRGRgC6p4\nEfa2qOofq29UgwhP6jwxlxEnUozxJmTOk/GWBB+kpbkvxEyqDPLrVnXlrmu/lXI1\n65lmdtv1OCRCjyCyFVUL6sP7gRoSidADl9ESQzSKjggmZ4Ks8NqYrLKUkKjXLoPd\nGpg3Wrku5noOCi35KcwzseTIsPUktqXZV9D51Pee0gqroc4UL0cBYXtqL36YxkKh\naKUP547svuyJvvOaL4rCnSW3uJoAtBaIMPMrg3dtYdQ4GIurlin4iTO0PUKhPacy\nEC4gr1gaN7i1pBCFp5E/e2Zt8KqqdOD2xx4nukv0twuRc8OI81+ya6LoEi1Sd+zf\n82E9xR2WbGAN38mEv6bXaOtiluPq4FhvVYZ8fEaiCbS0OJfkcCFwygOQ3aIuyqw4\nJdmC1hUqie+xdfjcV/owXXrvVSDJAYoQGIzl6KkA1Pu7koYRcBcpDPHUSkooWI0H\n69fb4MPbxwO/9lcv0WhF\n=MiYA\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 48803e8f5a1546fd632060568d9763211f5b7a93\nparent f340b1aa9f6a94f4014552d9d1f6a1df41f0a6ef\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747658011 +0200\ncommitter GitHub <noreply@github.com> 1747658011 +0200\n\nRename `borders()` to `annotation_borders()` (#6399)\n\n* extract borders function\n\n* rename `borders()` -> `annotation_borders()`\n\n* propagate name change\n\n* deprecate `borders()`\n\n* document\n\n* remove unrelated example\n\n* adjust pkgdown index\n\n* use `annotate()` to avoid propagating labels\n\n* add test\n\n* add news bullet",
+        "verified_at": "2025-05-19T12:33:35Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/0d9c2982411949c75f9a249eeba6be3c596526d6",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/0d9c2982411949c75f9a249eeba6be3c596526d6",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/0d9c2982411949c75f9a249eeba6be3c596526d6/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f340b1aa9f6a94f4014552d9d1f6a1df41f0a6ef",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/f340b1aa9f6a94f4014552d9d1f6a1df41f0a6ef",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/f340b1aa9f6a94f4014552d9d1f6a1df41f0a6ef"
+      }
+    ]
+  },
+  {
+    "sha": "f340b1aa9f6a94f4014552d9d1f6a1df41f0a6ef",
+    "node_id": "C_kwDNS-7aAChmMzQwYjFhYTlmNmE5NGY0MDE0NTUyZDlkMWY2YTFkZjQxZjBhNmVm",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-19T12:07:33Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-19T12:07:33Z"
+      },
+      "message": "Clear merge debris (Re: #6416) (#6432)\n\n* rename `is.waiver()` to `is_waiver()`\n\n* rename `is.zero()` to `is_zero()`\n\n* rename `is.rel()` to `is_rel()`\n\n* replace `is.formula()` with `rlang::is_formula()`\n\n* rename `is.derived()` to `is_derived()`\n\n* rename `is.sec_axis()` to `is_sec_axis()`\n\n* rename `is.discrete()` to `is_discrete()`\n\n* include novelty elements in `is_theme_element()`\n\n* consistently use `is_theme_element()`\n\n* catch an `is_zero()` case",
+      "tree": {
+        "sha": "1e77ddc0879765a2be5463687026a37b1063a733",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/1e77ddc0879765a2be5463687026a37b1063a733"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/f340b1aa9f6a94f4014552d9d1f6a1df41f0a6ef",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoKx8FCRC1aQ7uu5UhlAAAQzsQAGx7zdBKZTzGB8F3t3y9jp87\nsWNH0qrxCOQ1/4NtMDhjTi5/QYCBrdgGbiYYmsYy8Y3heDDVJnO49dILAQeon8xi\nACXaw5D9AmQSh5eaEo8BcwS9eMJAAus24vZ68gczMDbV83ODecp7gN/AKdViu3va\nT4UFaagc/YEiBZQAINtnzVn4Rq5tuyXq/CKZc/u96AVVuiccA6Llmc0AZy/nixL6\nNQPH6LWffpn7b6aNuUAm143NseImzORqjjFtepEUc7OWtPgRHWCiSTbmI3cp1DGw\nafjldprOqXtBOOcWC1KSw/TohHdLjkfuLp/KO78V8Hqn6dhhypaRrJElI+J0F25T\nqdJLUIa4ijyETqyboR02BJnto77ciK1xrUD2OWffMaYY8dANGpatzXrSMipiqjT4\nEKO3m2pn6ncps82Lr6Bu15U/fJ9EeQ89MqW9wZWB42nJhHPIsiwjSCK33RF/4vQl\nsnJdvKUJPGWhjoL0VwRpGpeImOXgJ9w3b66fMSXbUJ2+O8p4Ht5r3Ao0HyxMrvak\n68t6Iqs4hYUXDUEHBJWWR/kz0kJg3zPF2fDZAOe4TGB7W/X5kw4dDQcfeFNgw47o\npjzQIKgxspqNvp5JBg8TNxNykEXUeAsLI9ZdM0LU1SxI5QUxT/NhhiQpS0zLLad2\npjKy8G5qfUEQoXDTT+uT\n=PRhR\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 1e77ddc0879765a2be5463687026a37b1063a733\nparent a7371dbc4ab8f92a470af28248cc8366afa17f55\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747656453 +0200\ncommitter GitHub <noreply@github.com> 1747656453 +0200\n\nClear merge debris (Re: #6416) (#6432)\n\n* rename `is.waiver()` to `is_waiver()`\n\n* rename `is.zero()` to `is_zero()`\n\n* rename `is.rel()` to `is_rel()`\n\n* replace `is.formula()` with `rlang::is_formula()`\n\n* rename `is.derived()` to `is_derived()`\n\n* rename `is.sec_axis()` to `is_sec_axis()`\n\n* rename `is.discrete()` to `is_discrete()`\n\n* include novelty elements in `is_theme_element()`\n\n* consistently use `is_theme_element()`\n\n* catch an `is_zero()` case",
+        "verified_at": "2025-05-19T12:07:54Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/f340b1aa9f6a94f4014552d9d1f6a1df41f0a6ef",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/f340b1aa9f6a94f4014552d9d1f6a1df41f0a6ef",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/f340b1aa9f6a94f4014552d9d1f6a1df41f0a6ef/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a7371dbc4ab8f92a470af28248cc8366afa17f55",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/a7371dbc4ab8f92a470af28248cc8366afa17f55",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/a7371dbc4ab8f92a470af28248cc8366afa17f55"
+      }
+    ]
+  },
+  {
+    "sha": "a7371dbc4ab8f92a470af28248cc8366afa17f55",
+    "node_id": "C_kwDNS-7aAChhNzM3MWRiYzRhYjhmOTJhNDcwYWYyODI0OGNjODM2NmFmYTE3ZjU1",
+    "commit": {
+      "author": {
+        "name": "Teun van den Brand",
+        "email": "49372158+teunbrand@users.noreply.github.com",
+        "date": "2025-05-19T12:07:05Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-19T12:07:05Z"
+      },
+      "message": "Boilerplate functions (#6143)\n\n* write boilerplate function\n\n* adopt boilerplate where possible\n\n* write out all non-standard arguments\n\n* automatically fill in parameters\n\n* incorporate small checks\n\n* document\n\n* accept visual snapshots\n\n* Update R/boilerplates.R\r\n\r\nThanks June!\n\nCo-authored-by: June Choe <52832839+yjunechoe@users.noreply.github.com>\n\n* Adopt advice from June\n\n* docfix\n\n* Apply suggestions from code review\n\nCo-authored-by: June Choe <52832839+yjunechoe@users.noreply.github.com>\n\n* ensure `list2()` can be found\n\n* rename `boilerplate()` to `make_constructor()`\n\n* give body pretty braces\n\n* purge unused parameters in `stat_bin()`\n\n* add Stat method for `make_constructor()`\n\n* use the `make_constructor()` for Stats\n\n* revert 4dd78b5c for `layer_sf()` stats\n\n* mechanism to hide internal variables\n\n* document\n\n* make GeomCol parent of `geom_col()` again for error message purposes\n\n* rebalance omissions\n\n* include example of `checks` argument\n\n* Hide origin/right arguments that are deprecated\n\n* avoid arbitrary whitespace changes\n\n* apply boilerplate to `stat_connect()`\n\n* Also boilerplate `stat_manual()`\n\n* boilerplate `geom_text()`\n\n* remove deprecated args\n\n* add news bullet\n\n---------\n\nCo-authored-by: June Choe <52832839+yjunechoe@users.noreply.github.com>",
+      "tree": {
+        "sha": "5a2e770534006d8f390326bef988b603c3c2c4fa",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/git/trees/5a2e770534006d8f390326bef988b603c3c2c4fa"
+      },
+      "url": "https://api.github.com/repos/tidyverse/ggplot2/git/commits/a7371dbc4ab8f92a470af28248cc8366afa17f55",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoKx7pCRC1aQ7uu5UhlAAA2eIQADET00ncPQKiFstQhzU5/2Ql\ntTH3X88RyGP/23lE+/JOY04ttnKBTdvoc71f5j5Cigyw8qPXjT92NmfMF1F2VxxQ\n4Fw0NpXcLd+c+ifQFOm2PETfYOD1o8HLhrdM83w4V1L0wARQWo+6Q36GQ8F9Fr23\nKm+qPhFJM17j/8UTLwCHhJ3sckLCj8lubNZE17PnjJvfGHHG3DHf1+Fied4uJQ8f\nA6Kv/N9yVFsDdL71XRLwGLgTAd8AvSgU7C2LOgzpFwBiN/veRCOL4MT+jg844dlb\nvoMLoUqcYu32QI9RAi47dWpQhzhS23EK5Uc9eitfI/eT1IgVURB3iAq6DW0zro7q\nOKWA9lUJ3H7ONlDWzWoStkjFTOj6JotWxDeJtHFLPcTtbscNqFfFnGb3guJ/dgQd\nIGvYQDf/xX11AjJsqZVBFaJX4Peky3glCYBQhbMI8vInIyJqn/WF5qDOU3Iax5vv\nQAgUp+aOSmuAdRXyY6aeHy7y5k7SpMjf3tOpU0uSExE6qn83RTPOOeUXrplwnAzd\n96YO9eetQ2N/CheP8McRfOLZ7fKoznx9edv1ucOzJY0Jbb30eNlY5elk9X7jaZXU\nsdHaaQ17rOjWHmhHK4Pq8QwDTwqbGKw79HoXMAsTV8G98X73XHfZipCIQ+Te29ZV\nsG5bwYRdEqZ+6NNoeHsr\n=DwLO\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 5a2e770534006d8f390326bef988b603c3c2c4fa\nparent 4f9b9b4bf662f9db150e5a0f5cbe65946c5ac325\nauthor Teun van den Brand <49372158+teunbrand@users.noreply.github.com> 1747656425 +0200\ncommitter GitHub <noreply@github.com> 1747656425 +0200\n\nBoilerplate functions (#6143)\n\n* write boilerplate function\n\n* adopt boilerplate where possible\n\n* write out all non-standard arguments\n\n* automatically fill in parameters\n\n* incorporate small checks\n\n* document\n\n* accept visual snapshots\n\n* Update R/boilerplates.R\r\n\r\nThanks June!\n\nCo-authored-by: June Choe <52832839+yjunechoe@users.noreply.github.com>\n\n* Adopt advice from June\n\n* docfix\n\n* Apply suggestions from code review\n\nCo-authored-by: June Choe <52832839+yjunechoe@users.noreply.github.com>\n\n* ensure `list2()` can be found\n\n* rename `boilerplate()` to `make_constructor()`\n\n* give body pretty braces\n\n* purge unused parameters in `stat_bin()`\n\n* add Stat method for `make_constructor()`\n\n* use the `make_constructor()` for Stats\n\n* revert 4dd78b5c for `layer_sf()` stats\n\n* mechanism to hide internal variables\n\n* document\n\n* make GeomCol parent of `geom_col()` again for error message purposes\n\n* rebalance omissions\n\n* include example of `checks` argument\n\n* Hide origin/right arguments that are deprecated\n\n* avoid arbitrary whitespace changes\n\n* apply boilerplate to `stat_connect()`\n\n* Also boilerplate `stat_manual()`\n\n* boilerplate `geom_text()`\n\n* remove deprecated args\n\n* add news bullet\n\n---------\n\nCo-authored-by: June Choe <52832839+yjunechoe@users.noreply.github.com>",
+        "verified_at": "2025-05-19T12:07:18Z"
+      }
+    },
+    "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/a7371dbc4ab8f92a470af28248cc8366afa17f55",
+    "html_url": "https://github.com/tidyverse/ggplot2/commit/a7371dbc4ab8f92a470af28248cc8366afa17f55",
+    "comments_url": "https://api.github.com/repos/tidyverse/ggplot2/commits/a7371dbc4ab8f92a470af28248cc8366afa17f55/comments",
+    "author": {
+      "login": "teunbrand",
+      "id": 49372158,
+      "node_id": "MDQ6VXNlcjQ5MzcyMTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49372158?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/teunbrand",
+      "html_url": "https://github.com/teunbrand",
+      "followers_url": "https://api.github.com/users/teunbrand/followers",
+      "following_url": "https://api.github.com/users/teunbrand/following{/other_user}",
+      "gists_url": "https://api.github.com/users/teunbrand/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/teunbrand/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/teunbrand/subscriptions",
+      "organizations_url": "https://api.github.com/users/teunbrand/orgs",
+      "repos_url": "https://api.github.com/users/teunbrand/repos",
+      "events_url": "https://api.github.com/users/teunbrand/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/teunbrand/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4f9b9b4bf662f9db150e5a0f5cbe65946c5ac325",
+        "url": "https://api.github.com/repos/tidyverse/ggplot2/commits/4f9b9b4bf662f9db150e5a0f5cbe65946c5ac325",
+        "html_url": "https://github.com/tidyverse/ggplot2/commit/4f9b9b4bf662f9db150e5a0f5cbe65946c5ac325"
+      }
+    ]
+  }
+]
